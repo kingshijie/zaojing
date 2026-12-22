@@ -1,0 +1,153 @@
+{
+  "file": "visit10.jpg",
+  "source_url": "https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8",
+  "input_width": 3072,
+  "input_height": 4096,
+  "focal_exif_35mm": 15,
+  "comparison_scale": "原图的三分之一，左上原点，X 向右，Y 向下。仅使用画面上半部。",
+  "procedure": "在本版模型几何及材质锁定后，另用广角斜仰照片取两个深度的 29 个装饰中心，拟合相机，不改对象。相机定位使用工程保存后的画板包络中心。首层浅色雕带的两条边界均未加入相机拟合。",
+  "boundaries": "从图中 (490, 390) 起，每 10° 抽一条射线，沿 (260 sin θ, −186 cos θ) 从中心向外。先单独在照片展开图上粗读内外边界，在半径比例 ±0.025 内，按邻近 ±1.2° 的绿通道中值梯度确定明暗分界。环形比例仅用来定义采样方向，没有拉伸照片或模型。",
+  "calculation": "以 8 份卷云底雕实有顶点作透视投影，在各方向的 ±0.125° 范围取最内和最外点，减去照片相应的边界，换算为比较图上的实际像素距离。正值表示沿射线远离图心。统计中位绝对差及第 90 百分位。",
+  "limitations": "浅色彩画过渡、阴影、遮挡、拍摄畸变和构件可见面的差异均会影响检测。正反方向与地理朝向未知，仅核对装饰分布和云带。数字为单幅照片上的投影差，不能推为文物尺寸或测量精度。",
+  "meshes": {
+    "1 · 卷云底雕 01": 301740,
+    "1 · 卷云底雕 02": 301740,
+    "1 · 卷云底雕 03": 301740,
+    "1 · 卷云底雕 04": 301740,
+    "1 · 卷云底雕 05": 301740,
+    "1 · 卷云底雕 06": 301740,
+    "1 · 卷云底雕 07": 301740,
+    "1 · 卷云底雕 08": 301740
+  },
+  "vertices_checked": 2413920,
+  "landmarks": 29,
+  "angles": 36,
+  "camera_fields": [
+    "eye X m",
+    "eye -Y m",
+    "eye -Z m",
+    "roll rad",
+    "pitch rad",
+    "yaw rad",
+    "focal px",
+    "cx px",
+    "cy px",
+    "k1"
+  ],
+  "fits": [
+    {
+      "mode": "等效15mm",
+      "parameters": [
+        0.714221626,
+        3.2328596107,
+        2.6205802692,
+        0.0426001003,
+        0.4295689864,
+        0.1441569505,
+        591.6802093074,
+        516.6258174803,
+        610.080880513,
+        -0.0
+      ],
+      "rmse_px": 3.665,
+      "projection_bounds": [
+        213.67,
+        194.952,
+        756.209,
+        579.254
+      ],
+      "comparison": [
+        {
+          "side": "内缘",
+          "mean_signed_difference_px": 4.723,
+          "median_absolute_difference_px": 4.091,
+          "p90_absolute_difference_px": 12.982,
+          "max_absolute_difference_px": 14.739
+        },
+        {
+          "side": "外缘",
+          "mean_signed_difference_px": 7.233,
+          "median_absolute_difference_px": 5.454,
+          "p90_absolute_difference_px": 17.973,
+          "max_absolute_difference_px": 19.41
+        }
+      ]
+    },
+    {
+      "mode": "自由焦距",
+      "parameters": [
+        0.7559191808,
+        3.5398756798,
+        2.7666178828,
+        0.0440780803,
+        0.3708610007,
+        0.147292527,
+        618.2947975265,
+        512.7154522045,
+        647.0945320437,
+        0.0
+      ],
+      "rmse_px": 3.394,
+      "projection_bounds": [
+        222.544,
+        212.265,
+        750.14,
+        579.926
+      ],
+      "comparison": [
+        {
+          "side": "内缘",
+          "mean_signed_difference_px": -2.652,
+          "median_absolute_difference_px": 4.951,
+          "p90_absolute_difference_px": 13.952,
+          "max_absolute_difference_px": 16.318
+        },
+        {
+          "side": "外缘",
+          "mean_signed_difference_px": -0.909,
+          "median_absolute_difference_px": 4.567,
+          "p90_absolute_difference_px": 10.748,
+          "max_absolute_difference_px": 17.145
+        }
+      ]
+    },
+    {
+      "mode": "等效15mm及一阶径向项",
+      "parameters": [
+        0.7172735453,
+        3.2246302258,
+        2.6189734256,
+        0.0430970386,
+        0.4147149215,
+        0.1445979537,
+        591.6802093072,
+        516.2448645018,
+        619.1173288843,
+        -0.0125254514
+      ],
+      "rmse_px": 3.613,
+      "projection_bounds": [
+        212.585,
+        191.919,
+        756.807,
+        579.246
+      ],
+      "comparison": [
+        {
+          "side": "内缘",
+          "mean_signed_difference_px": 5.89,
+          "median_absolute_difference_px": 4.754,
+          "p90_absolute_difference_px": 14.742,
+          "max_absolute_difference_px": 16.802
+        },
+        {
+          "side": "外缘",
+          "mean_signed_difference_px": 8.448,
+          "median_absolute_difference_px": 5.699,
+          "p90_absolute_difference_px": 19.842,
+          "max_absolute_difference_px": 21.495
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2358 @@
+{
+ "file": "Longfu_Tiangong.blend",
+ "version": "5.3.1",
+ "objects": 2868,
+ "materials": 79,
+ "worlds": 5,
+ "texts": [
+  "00  阅读说明 • 项目与机位",
+  "01  图版目录"
+ ],
+ "cameras": 30,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "01  正仰 · 天宫藻井",
+   "section": "总览",
+   "mode": "实装",
+   "cue": "",
+   "source": "01  正仰 · 天宫藻井",
+   "filepath": "//renders/Longfu_01.png",
+   "width": 4096,
+   "height": 4096,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 144,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.23,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.0,
+    0.0,
+    -4.07999992
+   ],
+   "direction": [
+    0.0,
+    1.5e-07,
+    0.99999994
+   ],
+   "camera_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.99999994,
+     -1.5e-07,
+     0.0
+    ],
+    [
+     0.0,
+     1.5e-07,
+     -0.99999994,
+     -4.07999992
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 20.08,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 2,
+   "title": "02  斜仰 · 层阁与云枋",
+   "section": "总览",
+   "mode": "实装",
+   "cue": "",
+   "source": "02  斜仰 · 层阁与云枋",
+   "filepath": "//renders/Longfu_02.png",
+   "width": 4096,
+   "height": 3474,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 144,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.078,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -4.45070982,
+    0.30704978,
+    -2.91916227
+   ],
+   "direction": [
+    0.71585822,
+    -0.04938639,
+    0.6964969
+   ],
+   "camera_matrix": [
+    [
+     -0.06883791,
+     -0.69484401,
+     -0.71585822,
+     -4.45070982
+    ],
+    [
+     -0.99762774,
+     0.0479546,
+     0.04938639,
+     0.30704978
+    ],
+    [
+     1.286e-05,
+     0.7175597,
+     -0.6964969,
+     -2.91916227
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.002588483504951,
+    -0.06412585079669952
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 47.71599,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 3,
+   "title": "03  逆向斜仰 · 补木与漆层",
+   "section": "总览",
+   "mode": "实装",
+   "cue": "",
+   "source": "03  逆向斜仰 · 补木与漆层",
+   "filepath": "//renders/Longfu_03.png",
+   "width": 4096,
+   "height": 3074,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 136,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.58,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 85,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.05447648,
+    3.5148859,
+    -2.65727711
+   ],
+   "direction": [
+    0.01202094,
+    -0.77561235,
+    0.63109505
+   ],
+   "camera_matrix": [
+    [
+     -0.9999271,
+     0.00108385,
+     -0.01202094,
+     -0.05447648
+    ],
+    [
+     -0.00864014,
+     0.63115036,
+     0.77561235,
+     3.5148859
+    ],
+    [
+     0.00842767,
+     0.77565974,
+     -0.63109505,
+     -2.65727711
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    -0.005402028560638428,
+    -0.004999319091439247
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 57.59737,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 4,
+   "title": "04  方井 · 展陈全貌",
+   "section": "总览",
+   "mode": "实装",
+   "cue": "",
+   "source": "04  方井 · 展陈全貌",
+   "filepath": "//renders/Longfu_04.png",
+   "width": 4096,
+   "height": 3210,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.072,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.0,
+    0.0,
+    -6.78999996
+   ],
+   "direction": [
+    0.0,
+    1.5e-07,
+    1.0
+   ],
+   "camera_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     -1.5e-07,
+     0.0
+    ],
+    [
+     0.0,
+     1.5e-07,
+     -1.0,
+     -6.78999996
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 23.35,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 5,
+   "title": "05  斜侧 · 方圆关系",
+   "section": "总览",
+   "mode": "实装",
+   "cue": "",
+   "source": "05  斜侧 · 方圆关系",
+   "filepath": "//renders/Longfu_05.png",
+   "width": 4096,
+   "height": 2878,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.286,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -9.50500011,
+    -6.88999987,
+    -6.704
+   ],
+   "direction": [
+    0.68916589,
+    0.49956375,
+    0.52486801
+   ],
+   "camera_matrix": [
+    [
+     0.58690482,
+     -0.42496255,
+     -0.68916589,
+     -9.50500011
+    ],
+    [
+     -0.80965596,
+     -0.30804756,
+     -0.49956375,
+     -6.88999987
+    ],
+    [
+     -1e-08,
+     0.85118377,
+     -0.52486801,
+     -6.704
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    -0.03099999949336052,
+    0.09300000220537186
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 36.31,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 6,
+   "title": "06  侧看两重楼阁",
+   "section": "首层",
+   "mode": "实装",
+   "cue": "",
+   "source": "06  侧看两重楼阁",
+   "filepath": "//renders/Longfu_06.png",
+   "width": 4096,
+   "height": 2733,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 128,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.406,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -4.43506002,
+    0.21229556,
+    -1.04299593
+   ],
+   "direction": [
+    0.85908294,
+    -0.04112199,
+    0.51018184
+   ],
+   "camera_matrix": [
+    [
+     -0.05113749,
+     -0.50927544,
+     -0.85908294,
+     -4.43506002
+    ],
+    [
+     -0.99867576,
+     0.03091173,
+     0.04112199,
+     0.21229556
+    ],
+    [
+     0.00561332,
+     0.86004823,
+     -0.51018184,
+     -1.04299593
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.03966832906007767,
+    0.013784302398562431
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 57.69123,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 7,
+   "title": "07  五踩如意斗栱",
+   "section": "首层",
+   "mode": "实装",
+   "cue": "",
+   "source": "07  五踩如意斗栱",
+   "filepath": "//renders/Longfu_07.png",
+   "width": 4096,
+   "height": 2435,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.096,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -2.95799994,
+    0.12,
+    -0.52100003
+   ],
+   "direction": [
+    0.89076596,
+    -0.02905446,
+    0.45353252
+   ],
+   "camera_matrix": [
+    [
+     -0.03260003,
+     -0.45329145,
+     -0.89076596,
+     -2.95799994
+    ],
+    [
+     -0.99946851,
+     0.01478514,
+     0.02905446,
+     0.12
+    ],
+    [
+     -4e-08,
+     0.89123964,
+     -0.45353252,
+     -0.52100003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 57.12,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 8,
+   "title": "08  卷云枋 · 内外出跳",
+   "section": "首层",
+   "mode": "实装",
+   "cue": "",
+   "source": "08  卷云枋 · 内外出跳",
+   "filepath": "//renders/Longfu_08.png",
+   "width": 4096,
+   "height": 3160,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 116,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.163,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 85,
+   "camera_type": "PERSP",
+   "location_m": [
+    1.52164781,
+    0.34829426,
+    -1.64199996
+   ],
+   "direction": [
+    0.04931539,
+    0.01128792,
+    0.99871945
+   ],
+   "camera_matrix": [
+    [
+     0.223122,
+     -0.97354221,
+     -0.04931539,
+     1.52164781
+    ],
+    [
+     -0.97479039,
+     -0.2228363,
+     -0.01128792,
+     0.34829426
+    ],
+    [
+     1e-08,
+     0.05059075,
+     -0.99871945,
+     -1.64199996
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 111.55,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 9,
+   "title": "09  三阁 · 新旧木色",
+   "section": "首层",
+   "mode": "实装",
+   "cue": "",
+   "source": "09  三阁 · 新旧木色",
+   "filepath": "//renders/Longfu_09.png",
+   "width": 4096,
+   "height": 2702,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.134,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 85,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.72902709,
+    0.72902709,
+    -1.20099998
+   ],
+   "direction": [
+    0.6077863,
+    -0.6077863,
+    0.51106912
+   ],
+   "camera_matrix": [
+    [
+     -0.70710671,
+     -0.3613804,
+     -0.6077863,
+     -0.72902709
+    ],
+    [
+     -0.70710671,
+     0.3613804,
+     0.6077863,
+     0.72902709
+    ],
+    [
+     -2e-08,
+     0.85953957,
+     -0.51106912,
+     -1.20099998
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 112.88,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 10,
+   "title": "10  攒尖与歇山",
+   "section": "首层",
+   "mode": "实装",
+   "cue": "",
+   "source": "10  攒尖与歇山",
+   "filepath": "//renders/Longfu_10.png",
+   "width": 4096,
+   "height": 2882,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.156,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.138,
+    0.16599999,
+    0.33500001
+   ],
+   "direction": [
+    -0.06598845,
+    -0.99577689,
+    0.06382491
+   ],
+   "camera_matrix": [
+    [
+     -0.99781126,
+     0.00422032,
+     0.06598845,
+     0.138
+    ],
+    [
+     0.06612326,
+     0.06368522,
+     0.99577689,
+     0.16599999
+    ],
+    [
+     1e-08,
+     0.99796098,
+     -0.06382491,
+     0.33500001
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 69.0,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 11,
+   "title": "11  圆亭 · 重檐宝顶",
+   "section": "首层",
+   "mode": "实装",
+   "cue": "",
+   "source": "11  圆亭 · 重檐宝顶",
+   "filepath": "//renders/Longfu_11.png",
+   "width": 4096,
+   "height": 4719,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 136,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.134,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 85,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.32757702,
+    0.79084086,
+    0.032
+   ],
+   "direction": [
+    0.37854055,
+    -0.91387749,
+    0.14674792
+   ],
+   "camera_matrix": [
+    [
+     -0.92387933,
+     -0.056158,
+     -0.37854055,
+     -0.32757702
+    ],
+    [
+     -0.38268343,
+     0.13557737,
+     0.91387749,
+     0.79084086
+    ],
+    [
+     -1e-08,
+     0.98917383,
+     -0.14674792,
+     0.032
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.020999999716877937
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 196.27,
+   "sensor_width": 36.0,
+   "focus_m": 2.459081,
+   "f_stop": 12.800000190734863
+  },
+  {
+   "id": 12,
+   "title": "12  高低云枋与连廊",
+   "section": "二层",
+   "mode": "实装",
+   "cue": "",
+   "source": "12  高低云枋与连廊",
+   "filepath": "//renders/Longfu_12.png",
+   "width": 4096,
+   "height": 2409,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.216,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -2.88800001,
+    0.22400001,
+    0.17200001
+   ],
+   "direction": [
+    0.88375932,
+    -0.10549062,
+    0.4558959
+   ],
+   "camera_matrix": [
+    [
+     -0.11852439,
+     -0.45268235,
+     -0.88375932,
+     -2.88800001
+    ],
+    [
+     -0.99295115,
+     0.05403479,
+     0.10549062,
+     0.22400001
+    ],
+    [
+     1e-08,
+     0.89003301,
+     -0.4558959,
+     0.17200001
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 46.22,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 13,
+   "title": "13  转角 · 爬廊与彩画",
+   "section": "二层",
+   "mode": "实装",
+   "cue": "",
+   "source": "13  转角 · 爬廊与彩画",
+   "filepath": "//renders/Longfu_13.png",
+   "width": 4096,
+   "height": 2691,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.387,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.60699999,
+    -0.42500001,
+    0.61699998
+   ],
+   "direction": [
+    0.22619781,
+    -0.87741292,
+    0.42306161
+   ],
+   "camera_matrix": [
+    [
+     -0.96833897,
+     -0.10561269,
+     -0.22619781,
+     -0.60699999
+    ],
+    [
+     -0.24963871,
+     0.40966704,
+     0.87741292,
+     -0.42500001
+    ],
+    [
+     -1.5e-07,
+     0.90610093,
+     -0.42306161,
+     0.61699998
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 51.0,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 14,
+   "title": "14  补木 · 仰望殿阁",
+   "section": "二层",
+   "mode": "实装",
+   "cue": "",
+   "source": "14  补木 · 仰望殿阁",
+   "filepath": "//renders/Longfu_14.png",
+   "width": 4096,
+   "height": 3054,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.188,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.043,
+    -0.23,
+    0.361
+   ],
+   "direction": [
+    -0.02319581,
+    -0.84237713,
+    0.53838897
+   ],
+   "camera_matrix": [
+    [
+     -0.99962109,
+     0.01481971,
+     0.02319581,
+     0.043
+    ],
+    [
+     0.02752579,
+     0.53818494,
+     0.84237713,
+     -0.23
+    ],
+    [
+     1.5e-07,
+     0.84269631,
+     -0.53838897,
+     0.361
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 42.0,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 15,
+   "title": "15  抱厦阁 · 廊庑与方亭",
+   "section": "三四层",
+   "mode": "实装",
+   "cue": "",
+   "source": "15  抱厦阁 · 廊庑与方亭",
+   "filepath": "//renders/Longfu_15.png",
+   "width": 4096,
+   "height": 2977,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 1.849,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 84,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.071,
+    0.34099999,
+    1.602
+   ],
+   "direction": [
+    0.07754281,
+    -0.97593117,
+    0.20382671
+   ],
+   "camera_matrix": [
+    [
+     -0.9968583,
+     -0.01614406,
+     -0.07754281,
+     -0.071
+    ],
+    [
+     -0.07920555,
+     0.20318641,
+     0.97593117,
+     0.34099999
+    ],
+    [
+     1.5e-07,
+     0.97900712,
+     -0.20382671,
+     1.602
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 46.0,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 16,
+   "title": "16  角拱木与丹绿云枋",
+   "section": "三四层",
+   "mode": "实装",
+   "cue": "",
+   "source": "16  角拱木与丹绿云枋",
+   "filepath": "//renders/Longfu_16.png",
+   "width": 4096,
+   "height": 2878,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 1.204,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 86,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.26375082,
+    0.26375082,
+    0.653
+   ],
+   "direction": [
+    0.55084068,
+    -0.55084068,
+    0.62701589
+   ],
+   "camera_matrix": [
+    [
+     -0.70710671,
+     -0.44336715,
+     -0.55084068,
+     -0.26375082
+    ],
+    [
+     -0.70710671,
+     0.44336712,
+     0.55084068,
+     0.26375082
+    ],
+    [
+     -3e-08,
+     0.7790063,
+     -0.62701589,
+     0.653
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 61.847,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 17,
+   "title": "17  方井 · 门楼与栏牙",
+   "section": "五六层",
+   "mode": "实装",
+   "cue": "",
+   "source": "17  方井 · 门楼与栏牙",
+   "filepath": "//renders/Longfu_17.png",
+   "width": 4096,
+   "height": 2821,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.956,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 87,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.0,
+    0.88099998,
+    1.90600002
+   ],
+   "direction": [
+    7e-08,
+    -0.88256741,
+    0.47018594
+   ],
+   "camera_matrix": [
+    [
+     -0.99999994,
+     1.3e-07,
+     -7e-08,
+     0.0
+    ],
+    [
+     -0.0,
+     0.47018591,
+     0.88256741,
+     0.88099998
+    ],
+    [
+     1.5e-07,
+     0.88256735,
+     -0.47018594,
+     1.90600002
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 50.541,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 18,
+   "title": "18  檐下仰望星图",
+   "section": "五六层",
+   "mode": "实装",
+   "cue": "",
+   "source": "18  檐下仰望星图",
+   "filepath": "//renders/Longfu_18.png",
+   "width": 4096,
+   "height": 2643,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.699,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 85,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.191,
+    0.25400001,
+    1.71399999
+   ],
+   "direction": [
+    0.16600411,
+    -0.62934047,
+    0.75919247
+   ],
+   "camera_matrix": [
+    [
+     -0.96692753,
+     -0.19363306,
+     -0.16600411,
+     -0.191
+    ],
+    [
+     -0.25505123,
+     0.73408407,
+     0.62934047,
+     0.25400001
+    ],
+    [
+     -1.5e-07,
+     0.65086615,
+     -0.75919247,
+     1.71399999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 47.23,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 19,
+   "title": "19  内井 · 环层仰观",
+   "section": "五六层",
+   "mode": "实装",
+   "cue": "",
+   "source": "19  内井 · 环层仰观",
+   "filepath": "//renders/Longfu_19.png",
+   "width": 4096,
+   "height": 3824,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 136,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.2,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.28099999,
+    -0.25400001,
+    -1.92799997
+   ],
+   "direction": [
+    -0.0629541,
+    0.07502761,
+    0.99519223
+   ],
+   "camera_matrix": [
+    [
+     0.99800521,
+     -0.00473665,
+     0.0629541,
+     0.28099999
+    ],
+    [
+     0.0,
+     -0.99718148,
+     -0.07502761,
+     -0.25400001
+    ],
+    [
+     0.06313205,
+     0.07487796,
+     -0.99519223,
+     -1.92799997
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 23.071,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 20,
+   "title": "20  方井 · 四角斜托",
+   "section": "五六层",
+   "mode": "实装",
+   "cue": "",
+   "source": "20  方井 · 四角斜托",
+   "filepath": "//renders/Longfu_20.png",
+   "width": 4096,
+   "height": 3277,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 136,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.291,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    0.025,
+    0.005,
+    -1.71399999
+   ],
+   "direction": [
+    -0.00593246,
+    -0.00118646,
+    0.9999817
+   ],
+   "camera_matrix": [
+    [
+     0.7190007,
+     -0.69498402,
+     0.00593246,
+     0.025
+    ],
+    [
+     -0.69500083,
+     -0.71900797,
+     0.00118646,
+     0.005
+    ],
+    [
+     0.00344091,
+     -0.00497614,
+     -0.9999817,
+     -1.71399999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 44.0,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 21,
+   "title": "21  托井力士 · 甲",
+   "section": "力士",
+   "mode": "实装",
+   "cue": "",
+   "source": "21  托井力士 · 甲",
+   "filepath": "//renders/Longfu_21.png",
+   "width": 4096,
+   "height": 5126,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.276,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -1.40799999,
+    -1.29199994,
+    0.69499999
+   ],
+   "direction": [
+    -0.54386818,
+    -0.69557869,
+    0.46944401
+   ],
+   "camera_matrix": [
+    [
+     -0.7877785,
+     0.28915817,
+     0.54386818,
+     -1.40799999
+    ],
+    [
+     0.61595863,
+     0.36981788,
+     0.69557869,
+     -1.29199994
+    ],
+    [
+     6e-08,
+     0.88296235,
+     -0.46944401,
+     0.69499999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 22.83,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 22,
+   "title": "22  托井力士 · 乙",
+   "section": "力士",
+   "mode": "实装",
+   "cue": "",
+   "source": "22  托井力士 · 乙",
+   "filepath": "//renders/Longfu_22.png",
+   "width": 4096,
+   "height": 5133,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.153,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    1.34300005,
+    -1.36099994,
+    0.63700002
+   ],
+   "direction": [
+    0.62163514,
+    -0.59473079,
+    0.50976938
+   ],
+   "camera_matrix": [
+    [
+     -0.69129747,
+     -0.36834425,
+     -0.62163514,
+     1.34300005
+    ],
+    [
+     -0.72257024,
+     0.35240236,
+     0.59473079,
+     -1.36099994
+    ],
+    [
+     0.0,
+     0.86031103,
+     -0.50976938,
+     0.63700002
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 24.494,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 23,
+   "title": "23  托井力士 · 丙",
+   "section": "力士",
+   "mode": "实装",
+   "cue": "",
+   "source": "23  托井力士 · 丙",
+   "filepath": "//renders/Longfu_23.png",
+   "width": 4096,
+   "height": 5461,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.219,
+   "look": "AgX - High Contrast",
+   "color_transform": "AgX",
+   "lights": 84,
+   "camera_type": "PERSP",
+   "location_m": [
+    -0.08994649,
+    1.44044948,
+    -1.78476501
+   ],
+   "direction": [
+    -0.52400768,
+    0.10135518,
+    0.8456611
+   ],
+   "camera_matrix": [
+    [
+     -0.07204498,
+     0.84866077,
+     0.52400768,
+     -0.08994649
+    ],
+    [
+     0.98406076,
+     0.14612141,
+     -0.10135518,
+     1.44044948
+    ],
+    [
+     -0.16258496,
+     0.50835323,
+     -0.8456611,
+     -1.78476501
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.01769999973475933,
+    -0.010722669772803783
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 132.99474,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 24,
+   "title": "24  托井力士 · 丁",
+   "section": "力士",
+   "mode": "实装",
+   "cue": "",
+   "source": "24  托井力士 · 丁",
+   "filepath": "//renders/Longfu_24.png",
+   "width": 4096,
+   "height": 5082,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.257,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    1.34800005,
+    1.37699997,
+    0.68400002
+   ],
+   "direction": [
+    0.5900386,
+    0.59148473,
+    0.54954553
+   ],
+   "camera_matrix": [
+    [
+     0.70797157,
+     -0.38811156,
+     -0.5900386,
+     1.34800005
+    ],
+    [
+     -0.70624083,
+     -0.38906255,
+     -0.59148473,
+     1.37699997
+    ],
+    [
+     1.3e-07,
+     0.8354637,
+     -0.54954553,
+     0.68400002
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 29.56,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 25,
+   "title": "25  力士 · 腹甲兽面",
+   "section": "力士",
+   "mode": "实装",
+   "cue": "",
+   "source": "25  力士 · 腹甲兽面",
+   "filepath": "//renders/Longfu_25.png",
+   "width": 4096,
+   "height": 2968,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 120,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": -0.04,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    1.41700006,
+    1.41299999,
+    0.60900003
+   ],
+   "direction": [
+    0.63475078,
+    0.66868407,
+    0.38723776
+   ],
+   "camera_matrix": [
+    [
+     0.72526962,
+     -0.26659957,
+     -0.63475078,
+     1.41700006
+    ],
+    [
+     -0.68846482,
+     -0.28085178,
+     -0.66868407,
+     1.41299999
+    ],
+    [
+     0.0,
+     0.92197978,
+     -0.38723776,
+     0.60900003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 53.23,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 26,
+   "title": "26  展架 · 平棊与彩绘边框",
+   "section": "展架",
+   "mode": "实装",
+   "cue": "",
+   "source": "26  展架 · 平棊与彩绘边框",
+   "filepath": "//renders/Longfu_26.png",
+   "width": 4096,
+   "height": 2882,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.2,
+   "look": "AgX - Very High Contrast",
+   "color_transform": "AgX",
+   "lights": 83,
+   "camera_type": "PERSP",
+   "location_m": [
+    -1.00999999,
+    -0.331,
+    -1.49000001
+   ],
+   "direction": [
+    -0.51504391,
+    -0.02146025,
+    0.85689509
+   ],
+   "camera_matrix": [
+    [
+     -0.04163055,
+     0.85615212,
+     0.51504391,
+     -1.00999999
+    ],
+    [
+     0.99913305,
+     0.03567297,
+     0.02146025,
+     -0.331
+    ],
+    [
+     9e-08,
+     0.51549077,
+     -0.85689509,
+     -1.49000001
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 2608,
+   "lens_mm": 42.21,
+   "sensor_width": 36.0
+  },
+  {
+   "id": 27,
+   "title": "27  图版 · 八边星图",
+   "section": "分件图",
+   "mode": "stars",
+   "cue": "只显示盖井八边天文图。去除实装状态下遮住四边的素木圆框和方井。",
+   "source": "27  图版 · 八边星图",
+   "filepath": "//renders/Longfu_27.png",
+   "width": 4096,
+   "height": 4096,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 96,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.388,
+   "look": "AgX - High Contrast",
+   "color_transform": "AgX",
+   "lights": 3,
+   "camera_type": "ORTHO",
+   "location_m": [
+    0.0,
+    0.0,
+    0.045
+   ],
+   "direction": [
+    0.0,
+    1.5e-07,
+    1.0
+   ],
+   "camera_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     -1.5e-07,
+     0.0
+    ],
+    [
+     0.0,
+     1.5e-07,
+     -1.0,
+     0.045
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 22,
+   "orthographic_scale_m": 2.002
+  },
+  {
+   "id": 28,
+   "title": "28  图版 · 四尊力士",
+   "section": "分件图",
+   "mode": "guardians",
+   "cue": "按2026年馆方展板由左到右排列。移出四个角位便于比较，站位见正仰。",
+   "source": "28  图版 · 四尊力士",
+   "filepath": "//renders/Longfu_28.png",
+   "width": 4240,
+   "height": 2187,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 1.223,
+   "look": "AgX - High Contrast",
+   "color_transform": "AgX",
+   "lights": 4,
+   "camera_type": "ORTHO",
+   "location_m": [
+    0.0,
+    -7.16300011,
+    0.54299998
+   ],
+   "direction": [
+    0.0,
+    0.99999976,
+    -0.00055833
+   ],
+   "camera_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.00055833,
+     -0.99999976,
+     -7.16300011
+    ],
+    [
+     0.0,
+     0.99999976,
+     0.00055833,
+     0.54299998
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 39,
+   "orthographic_scale_m": 2.418
+  },
+  {
+   "id": 29,
+   "title": "29  图版 · 六层分解",
+   "section": "分件图",
+   "mode": "assembly",
+   "cue": "六层竖向拉开示意。第二层同时显示两段吊铁。外阳马和独立展架暂隐。",
+   "source": "29  图版 · 六层分解",
+   "filepath": "//renders/Longfu_29.png",
+   "width": 4096,
+   "height": 10089,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 96,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.607,
+   "look": "AgX - High Contrast",
+   "color_transform": "AgX",
+   "lights": 20,
+   "camera_type": "ORTHO",
+   "location_m": [
+    5.61499977,
+    -15.91100025,
+    0.80400002
+   ],
+   "direction": [
+    -0.32381099,
+    0.91757017,
+    0.23067567
+   ],
+   "camera_matrix": [
+    [
+     0.94300234,
+     0.07676566,
+     0.32381099,
+     5.61499977
+    ],
+    [
+     0.33278602,
+     -0.2175277,
+     -0.91757017,
+     -15.91100025
+    ],
+    [
+     -2e-08,
+     0.97303069,
+     -0.23067567,
+     0.80400002
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 0.014999999664723873,
+   "mesh_objects": 1704,
+   "orthographic_scale_m": 10.88424
+  },
+  {
+   "id": 30,
+   "title": "30  图版 · 纵剖",
+   "section": "分件图",
+   "mode": "section",
+   "cue": "六层主件、外阳马及吊铁。近裁面在中心线前约 1 mm，剪去前半边。仅视觉剖视，未生成截面封口。",
+   "source": "30  图版 · 纵剖",
+   "filepath": "//renders/Longfu_30.png",
+   "width": 4096,
+   "height": 2785,
+   "depth": 16,
+   "format": "PNG",
+   "engine": "CYCLES",
+   "limit": 112,
+   "minimum": 16,
+   "threshold": 0.014,
+   "denoiser": "OPENIMAGEDENOISE",
+   "bounces": 6,
+   "exposure": 0.868,
+   "look": "AgX - High Contrast",
+   "color_transform": "AgX",
+   "lights": 15,
+   "camera_type": "ORTHO",
+   "location_m": [
+    0.0,
+    -7.51599979,
+    1.55599999
+   ],
+   "direction": [
+    0.0,
+    1.0,
+    -8e-08
+   ],
+   "camera_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     8e-08,
+     -1.0,
+     -7.51599979
+    ],
+    [
+     0.0,
+     1.0,
+     8e-08,
+     1.55599999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "near": 7.514999866485596,
+   "mesh_objects": 1825,
+   "orthographic_scale_m": 5.061
+  }
+ ],
+ "tests": {
+  "Thirty scenes": true,
+  "Startup view": true,
+  "One camera per scene": true,
+  "No external data": true,
+  "Internal notes": true,
+  "Timeline": true,
+  "01 Index": true,
+  "01 Evaluated camera": true,
+  "01 Output": true,
+  "01 Dimensions": true,
+  "01 Renderer": true,
+  "01 Metric": true,
+  "01 Lights": true,
+  "01 Original shared meshes": true,
+  "01 Marker": true,
+  "02 Index": true,
+  "02 Evaluated camera": true,
+  "02 Output": true,
+  "02 Dimensions": true,
+  "02 Renderer": true,
+  "02 Metric": true,
+  "02 Lights": true,
+  "02 Original shared meshes": true,
+  "02 Marker": true,
+  "03 Index": true,
+  "03 Evaluated camera": true,
+  "03 Output": true,
+  "03 Dimensions": true,
+  "03 Renderer": true,
+  "03 Metric": true,
+  "03 Lights": true,
+  "03 Original shared meshes": true,
+  "03 Marker": true,
+  "04 Index": true,
+  "04 Evaluated camera": true,
+  "04 Output": true,
+  "04 Dimensions": true,
+  "04 Renderer": true,
+  "04 Metric": true,
+  "04 Lights": true,
+  "04 Original shared meshes": true,
+  "04 Marker": true,
+  "05 Index": true,
+  "05 Evaluated camera": true,
+  "05 Output": true,
+  "05 Dimensions": true,
+  "05 Renderer": true,
+  "05 Metric": true,
+  "05 Lights": true,
+  "05 Original shared meshes": true,
+  "05 Marker": true,
+  "06 Index": true,
+  "06 Evaluated camera": true,
+  "06 Output": true,
+  "06 Dimensions": true,
+  "06 Renderer": true,
+  "06 Metric": true,
+  "06 Lights": true,
+  "06 Original shared meshes": true,
+  "06 Marker": true,
+  "07 Index": true,
+  "07 Evaluated camera": true,
+  "07 Output": true,
+  "07 Dimensions": true,
+  "07 Renderer": true,
+  "07 Metric": true,
+  "07 Lights": true,
+  "07 Original shared meshes": true,
+  "07 Marker": true,
+  "08 Index": true,
+  "08 Evaluated camera": true,
+  "08 Output": true,
+  "08 Dimensions": true,
+  "08 Renderer": true,
+  "08 Metric": true,
+  "08 Lights": true,
+  "08 Original shared meshes": true,
+  "08 Marker": true,
+  "09 Index": true,
+  "09 Evaluated camera": true,
+  "09 Output": true,
+  "09 Dimensions": true,
+  "09 Renderer": true,
+  "09 Metric": true,
+  "09 Lights": true,
+  "09 Original shared meshes": true,
+  "09 Marker": true,
+  "10 Index": true,
+  "10 Evaluated camera": true,
+  "10 Output": true,
+  "10 Dimensions": true,
+  "10 Renderer": true,
+  "10 Metric": true,
+  "10 Lights": true,
+  "10 Original shared meshes": true,
+  "10 Marker": true,
+  "11 Index": true,
+  "11 Evaluated camera": true,
+  "11 Output": true,
+  "11 Dimensions": true,
+  "11 Renderer": true,
+  "11 Metric": true,
+  "11 Lights": true,
+  "11 Original shared meshes": true,
+  "11 Marker": true,
+  "12 Index": true,
+  "12 Evaluated camera": true,
+  "12 Output": true,
+  "12 Dimensions": true,
+  "12 Renderer": true,
+  "12 Metric": true,
+  "12 Lights": true,
+  "12 Original shared meshes": true,
+  "12 Marker": true,
+  "13 Index": true,
+  "13 Evaluated camera": true,
+  "13 Output": true,
+  "13 Dimensions": true,
+  "13 Renderer": true,
+  "13 Metric": true,
+  "13 Lights": true,
+  "13 Original shared meshes": true,
+  "13 Marker": true,
+  "14 Index": true,
+  "14 Evaluated camera": true,
+  "14 Output": true,
+  "14 Dimensions": true,
+  "14 Renderer": true,
+  "14 Metric": true,
+  "14 Lights": true,
+  "14 Original shared meshes": true,
+  "14 Marker": true,
+  "15 Index": true,
+  "15 Evaluated camera": true,
+  "15 Output": true,
+  "15 Dimensions": true,
+  "15 Renderer": true,
+  "15 Metric": true,
+  "15 Lights": true,
+  "15 Original shared meshes": true,
+  "15 Marker": true,
+  "16 Index": true,
+  "16 Evaluated camera": true,
+  "16 Output": true,
+  "16 Dimensions": true,
+  "16 Renderer": true,
+  "16 Metric": true,
+  "16 Lights": true,
+  "16 Original shared meshes": true,
+  "16 Marker": true,
+  "17 Index": true,
+  "17 Evaluated camera": true,
+  "17 Output": true,
+  "17 Dimensions": true,
+  "17 Renderer": true,
+  "17 Metric": true,
+  "17 Lights": true,
+  "17 Original shared meshes": true,
+  "17 Marker": true,
+  "18 Index": true,
+  "18 Evaluated camera": true,
+  "18 Output": true,
+  "18 Dimensions": true,
+  "18 Renderer": true,
+  "18 Metric": true,
+  "18 Lights": true,
+  "18 Original shared meshes": true,
+  "18 Marker": true,
+  "19 Index": true,
+  "19 Evaluated camera": true,
+  "19 Output": true,
+  "19 Dimensions": true,
+  "19 Renderer": true,
+  "19 Metric": true,
+  "19 Lights": true,
+  "19 Original shared meshes": true,
+  "19 Marker": true,
+  "20 Index": true,
+  "20 Evaluated camera": true,
+  "20 Output": true,
+  "20 Dimensions": true,
+  "20 Renderer": true,
+  "20 Metric": true,
+  "20 Lights": true,
+  "20 Original shared meshes": true,
+  "20 Marker": true,
+  "21 Index": true,
+  "21 Evaluated camera": true,
+  "21 Output": true,
+  "21 Dimensions": true,
+  "21 Renderer": true,
+  "21 Metric": true,
+  "21 Lights": true,
+  "21 Original shared meshes": true,
+  "21 Marker": true,
+  "22 Index": true,
+  "22 Evaluated camera": true,
+  "22 Output": true,
+  "22 Dimensions": true,
+  "22 Renderer": true,
+  "22 Metric": true,
+  "22 Lights": true,
+  "22 Original shared meshes": true,
+  "22 Marker": true,
+  "23 Index": true,
+  "23 Evaluated camera": true,
+  "23 Output": true,
+  "23 Dimensions": true,
+  "23 Renderer": true,
+  "23 Metric": true,
+  "23 Lights": true,
+  "23 Original shared meshes": true,
+  "23 Marker": true,
+  "24 Index": true,
+  "24 Evaluated camera": true,
+  "24 Output": true,
+  "24 Dimensions": true,
+  "24 Renderer": true,
+  "24 Metric": true,
+  "24 Lights": true,
+  "24 Original shared meshes": true,
+  "24 Marker": true,
+  "25 Index": true,
+  "25 Evaluated camera": true,
+  "25 Output": true,
+  "25 Dimensions": true,
+  "25 Renderer": true,
+  "25 Metric": true,
+  "25 Lights": true,
+  "25 Original shared meshes": true,
+  "25 Marker": true,
+  "26 Index": true,
+  "26 Evaluated camera": true,
+  "26 Output": true,
+  "26 Dimensions": true,
+  "26 Renderer": true,
+  "26 Metric": true,
+  "26 Lights": true,
+  "26 Original shared meshes": true,
+  "26 Marker": true,
+  "27 Index": true,
+  "27 Evaluated camera": true,
+  "27 Output": true,
+  "27 Dimensions": true,
+  "27 Renderer": true,
+  "27 Metric": true,
+  "27 Lights": true,
+  "27 Plate": true,
+  "27 Stars": true,
+  "28 Index": true,
+  "28 Evaluated camera": true,
+  "28 Output": true,
+  "28 Dimensions": true,
+  "28 Renderer": true,
+  "28 Metric": true,
+  "28 Lights": true,
+  "28 Plate": true,
+  "28 Instances": true,
+  "29 Index": true,
+  "29 Evaluated camera": true,
+  "29 Output": true,
+  "29 Dimensions": true,
+  "29 Renderer": true,
+  "29 Metric": true,
+  "29 Lights": true,
+  "29 Plate": true,
+  "29 Instances": true,
+  "30 Index": true,
+  "30 Evaluated camera": true,
+  "30 Output": true,
+  "30 Dimensions": true,
+  "30 Renderer": true,
+  "30 Metric": true,
+  "30 Lights": true,
+  "30 Plate": true,
+  "30 Near plane": true,
+  "Frame 01": true,
+  "Frame 02": true,
+  "Frame 03": true,
+  "Frame 04": true,
+  "Frame 05": true,
+  "Frame 06": true,
+  "Frame 07": true,
+  "Frame 08": true,
+  "Frame 09": true,
+  "Frame 10": true,
+  "Frame 11": true,
+  "Frame 12": true,
+  "Frame 13": true,
+  "Frame 14": true,
+  "Frame 15": true,
+  "Frame 16": true,
+  "Frame 17": true,
+  "Frame 18": true,
+  "Frame 19": true,
+  "Frame 20": true,
+  "Frame 21": true,
+  "Frame 22": true,
+  "Frame 23": true,
+  "Frame 24": true,
+  "Frame 25": true,
+  "Frame 26": true
+ },
+ "total": 302,
+ "passed": 302
+}

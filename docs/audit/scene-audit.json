@@ -1,0 +1,1133 @@
+{
+  "file": "Longfu_Tiangong.blend",
+  "Blender": "5.3.1",
+  "scene_objects": 2793,
+  "collections": 57,
+  "materials": 79,
+  "instances_expanded": {
+    "mesh_objects_or_datablocks": 2608,
+    "vertices": 59298342,
+    "faces": 58334944,
+    "triangles": 116976574
+  },
+  "unique_mesh": {
+    "mesh_objects_or_datablocks": 518,
+    "vertices": 28875985,
+    "faces": 28345366,
+    "triangles": 57031558
+  },
+  "library_dependencies": [],
+  "source_images": [],
+  "textures_via_images": 0,
+  "embedded_texts": [
+    "00  阅读说明 • 项目与机位",
+    "01  图版目录"
+  ],
+  "renderer": "CYCLES",
+  "pixels": [
+    4096,
+    4096
+  ],
+  "depth": "16",
+  "sample_limit": 144,
+  "adaptive_threshold": 0.014,
+  "views": [
+    {
+      "id": 1,
+      "label": "01  正仰 · 天宫藻井",
+      "ratio": 1.0,
+      "mm": 20.08,
+      "position": [
+        0.0,
+        0.0,
+        -4.08
+      ]
+    },
+    {
+      "id": 2,
+      "label": "02  斜仰 · 层阁与云枋",
+      "ratio": 1.179201,
+      "mm": 47.716,
+      "position": [
+        -4.45071,
+        0.30705,
+        -2.919162
+      ]
+    },
+    {
+      "id": 3,
+      "label": "03  逆向斜仰 · 补木与漆层",
+      "ratio": 1.332398,
+      "mm": 57.597,
+      "position": [
+        -0.054476,
+        3.514886,
+        -2.657277
+      ]
+    },
+    {
+      "id": 4,
+      "label": "04  方井 · 展陈全貌",
+      "ratio": 1.276,
+      "mm": 23.35,
+      "position": [
+        0.0,
+        0.0,
+        -6.79
+      ]
+    },
+    {
+      "id": 5,
+      "label": "05  斜侧 · 方圆关系",
+      "ratio": 1.423,
+      "mm": 36.31,
+      "position": [
+        -9.505,
+        -6.89,
+        -6.704
+      ]
+    },
+    {
+      "id": 6,
+      "label": "06  侧看两重楼阁",
+      "ratio": 1.498638,
+      "mm": 57.691,
+      "position": [
+        -4.43506,
+        0.212296,
+        -1.042996
+      ]
+    },
+    {
+      "id": 7,
+      "label": "07  五踩如意斗栱",
+      "ratio": 1.682,
+      "mm": 57.12,
+      "position": [
+        -2.958,
+        0.12,
+        -0.521
+      ]
+    },
+    {
+      "id": 8,
+      "label": "08  卷云枋 · 内外出跳",
+      "ratio": 1.296,
+      "mm": 111.55,
+      "position": [
+        1.521648,
+        0.348294,
+        -1.642
+      ]
+    },
+    {
+      "id": 9,
+      "label": "09  三阁 · 新旧木色",
+      "ratio": 1.516,
+      "mm": 112.88,
+      "position": [
+        -0.729027,
+        0.729027,
+        -1.201
+      ]
+    },
+    {
+      "id": 10,
+      "label": "10  攒尖与歇山",
+      "ratio": 1.421,
+      "mm": 69.0,
+      "position": [
+        0.138,
+        0.166,
+        0.335
+      ]
+    },
+    {
+      "id": 11,
+      "label": "11  圆亭 · 重檐宝顶",
+      "ratio": 0.868,
+      "mm": 196.27,
+      "position": [
+        -0.327577,
+        0.790841,
+        0.032
+      ]
+    },
+    {
+      "id": 12,
+      "label": "12  高低云枋与连廊",
+      "ratio": 1.7,
+      "mm": 46.22,
+      "position": [
+        -2.888,
+        0.224,
+        0.172
+      ]
+    },
+    {
+      "id": 13,
+      "label": "13  转角 · 爬廊与彩画",
+      "ratio": 1.522,
+      "mm": 51.0,
+      "position": [
+        -0.607,
+        -0.425,
+        0.617
+      ]
+    },
+    {
+      "id": 14,
+      "label": "14  补木 · 仰望殿阁",
+      "ratio": 1.341,
+      "mm": 42.0,
+      "position": [
+        0.043,
+        -0.23,
+        0.361
+      ]
+    },
+    {
+      "id": 15,
+      "label": "15  抱厦阁 · 廊庑与方亭",
+      "ratio": 1.376,
+      "mm": 46.0,
+      "position": [
+        -0.071,
+        0.341,
+        1.602
+      ]
+    },
+    {
+      "id": 16,
+      "label": "16  角拱木与丹绿云枋",
+      "ratio": 1.423,
+      "mm": 61.847,
+      "position": [
+        -0.263751,
+        0.263751,
+        0.653
+      ]
+    },
+    {
+      "id": 17,
+      "label": "17  方井 · 门楼与栏牙",
+      "ratio": 1.452,
+      "mm": 50.541,
+      "position": [
+        0.0,
+        0.881,
+        1.906
+      ]
+    },
+    {
+      "id": 18,
+      "label": "18  檐下仰望星图",
+      "ratio": 1.55,
+      "mm": 47.23,
+      "position": [
+        -0.191,
+        0.254,
+        1.714
+      ]
+    },
+    {
+      "id": 19,
+      "label": "19  内井 · 环层仰观",
+      "ratio": 1.071,
+      "mm": 23.071,
+      "position": [
+        0.281,
+        -0.254,
+        -1.928
+      ]
+    },
+    {
+      "id": 20,
+      "label": "20  方井 · 四角斜托",
+      "ratio": 1.25,
+      "mm": 44.0,
+      "position": [
+        0.025,
+        0.005,
+        -1.714
+      ]
+    },
+    {
+      "id": 21,
+      "label": "21  托井力士 · 甲",
+      "ratio": 0.799,
+      "mm": 22.83,
+      "position": [
+        -1.408,
+        -1.292,
+        0.695
+      ]
+    },
+    {
+      "id": 22,
+      "label": "22  托井力士 · 乙",
+      "ratio": 0.798,
+      "mm": 24.494,
+      "position": [
+        1.343,
+        -1.361,
+        0.637
+      ]
+    },
+    {
+      "id": 23,
+      "label": "23  托井力士 · 丙",
+      "ratio": 0.75,
+      "mm": 132.995,
+      "position": [
+        -0.089946,
+        1.440449,
+        -1.784765
+      ]
+    },
+    {
+      "id": 24,
+      "label": "24  托井力士 · 丁",
+      "ratio": 0.806,
+      "mm": 29.56,
+      "position": [
+        1.348,
+        1.377,
+        0.684
+      ]
+    },
+    {
+      "id": 25,
+      "label": "25  力士 · 腹甲兽面",
+      "ratio": 1.38,
+      "mm": 53.23,
+      "position": [
+        1.417,
+        1.413,
+        0.609
+      ]
+    },
+    {
+      "id": 26,
+      "label": "26  展架 · 平棊与彩绘边框",
+      "ratio": 1.421,
+      "mm": 42.21,
+      "position": [
+        -1.01,
+        -0.331,
+        -1.49
+      ]
+    }
+  ],
+  "checks": {
+    "camera_and_Cycles": true,
+    "self_contained": true,
+    "no_image_boards": true,
+    "materialized_mesh": true,
+    "valid_coordinates": true,
+    "camera_frame_markers": true,
+    "metres": true,
+    "six_tiers": true,
+    "unique_houses_L1": true,
+    "unique_houses_L2": true,
+    "unique_houses_L3": true,
+    "unique_houses_L5": true,
+    "consistent_house_spans": true,
+    "pavilions_68": true,
+    "16_two_stage_straps": true,
+    "8_mortises": true,
+    "shaft_spacing_and_diameter": true,
+    "mortise_01": true,
+    "mortise_02": true,
+    "mortise_03": true,
+    "mortise_04": true,
+    "mortise_05": true,
+    "mortise_06": true,
+    "mortise_07": true,
+    "mortise_08": true,
+    "unblocked_下段吊铁 01": true,
+    "unblocked_下段吊铁 02": true,
+    "unblocked_下段吊铁 03": true,
+    "unblocked_下段吊铁 04": true,
+    "unblocked_下段吊铁 05": true,
+    "unblocked_下段吊铁 06": true,
+    "unblocked_下段吊铁 07": true,
+    "unblocked_下段吊铁 08": true,
+    "unblocked_上段吊铁 01": true,
+    "unblocked_上段吊铁 02": true,
+    "unblocked_上段吊铁 03": true,
+    "unblocked_上段吊铁 04": true,
+    "unblocked_上段吊铁 05": true,
+    "unblocked_上段吊铁 06": true,
+    "unblocked_上段吊铁 07": true,
+    "unblocked_上段吊铁 08": true,
+    "pigment_on_all_painted_meshes": true,
+    "no_conjectural_extra_statues": true,
+    "paired_mitres": true,
+    "80_80": true,
+    "panels_20": true,
+    "coffer_spacing": true,
+    "guardians_4": true,
+    "paired_hands_力士 01 · 右擎": true,
+    "wrist_up_力士 01 · 右擎": true,
+    "wrist_down_力士 01 · 右擎": true,
+    "hand_reaches_力士 01 · 右擎": true,
+    "paired_hands_力士 02 · 左擎": true,
+    "wrist_up_力士 02 · 左擎": true,
+    "wrist_down_力士 02 · 左擎": true,
+    "hand_reaches_力士 02 · 左擎": true,
+    "paired_hands_力士 03 · 左擎": true,
+    "wrist_up_力士 03 · 左擎": true,
+    "wrist_down_力士 03 · 左擎": true,
+    "hand_reaches_力士 03 · 左擎": true,
+    "paired_hands_力士 04 · 右擎": true,
+    "wrist_up_力士 04 · 右擎": true,
+    "wrist_down_力士 04 · 右擎": true,
+    "hand_reaches_力士 04 · 右擎": true,
+    "star_count_1420": true,
+    "stars_mesh": true
+  },
+  "world_m": {
+    "min": [
+      -4.793315,
+      -3.76028,
+      -0.012348
+    ],
+    "max": [
+      4.793315,
+      3.760281,
+      3.13
+    ],
+    "span": [
+      9.58663,
+      7.52056,
+      3.142348
+    ]
+  },
+  "envelopes_m": {
+    "天宫 ｜ 六层井架": {
+      "min": [
+        -1.854512,
+        -1.854512,
+        -0.012348
+      ],
+      "max": [
+        1.854512,
+        1.854512,
+        3.13
+      ],
+      "span": [
+        3.709025,
+        3.709025,
+        3.142348
+      ]
+    },
+    "外阳马 ｜ 随瓣二十幅诸天彩绘": {
+      "min": [
+        -2.294576,
+        -2.294576,
+        1.273271
+      ],
+      "max": [
+        2.294576,
+        2.294576,
+        1.579
+      ],
+      "span": [
+        4.589152,
+        4.589152,
+        0.305729
+      ]
+    },
+    "方井 ｜ 陈列外檐与承托": {
+      "min": [
+        -4.793315,
+        -3.76028,
+        0.026
+      ],
+      "max": [
+        4.793315,
+        3.760281,
+        1.48018
+      ],
+      "span": [
+        9.58663,
+        7.52056,
+        1.45418
+      ]
+    },
+    "木雕 ｜ 托井力士": {
+      "min": [
+        -2.009302,
+        -2.042049,
+        0.246398
+      ],
+      "max": [
+        2.021586,
+        2.042891,
+        1.324169
+      ],
+      "span": [
+        4.030888,
+        4.08494,
+        1.077771
+      ]
+    }
+  },
+  "levels": {
+    "01  如意斗栱与平廊": {
+      "min": [
+        -1.854512,
+        -1.854512,
+        -0.012348
+      ],
+      "max": [
+        1.854512,
+        1.854512,
+        0.653
+      ],
+      "span": [
+        3.709025,
+        3.709025,
+        0.665348
+      ]
+    },
+    "02  山廊与起伏云枋": {
+      "min": [
+        -1.818102,
+        -1.818102,
+        0.046
+      ],
+      "max": [
+        1.818102,
+        1.818102,
+        1.6945
+      ],
+      "span": [
+        3.636204,
+        3.636204,
+        1.6485
+      ]
+    },
+    "03  抱厦阁与方亭": {
+      "min": [
+        -1.74,
+        -1.74,
+        1.430086
+      ],
+      "max": [
+        1.74,
+        1.74,
+        2.355
+      ],
+      "span": [
+        3.479999,
+        3.48,
+        0.924914
+      ]
+    },
+    "04  丹绿云枋": {
+      "min": [
+        -1.598,
+        -1.598,
+        2.242822
+      ],
+      "max": [
+        1.598,
+        1.598,
+        2.405
+      ],
+      "span": [
+        3.196,
+        3.196,
+        0.162178
+      ]
+    },
+    "05  四角方井": {
+      "min": [
+        -0.992071,
+        -0.992071,
+        2.231
+      ],
+      "max": [
+        0.992071,
+        0.992071,
+        3.051786
+      ],
+      "span": [
+        1.984142,
+        1.984142,
+        0.820786
+      ]
+    },
+    "06  盖井与星图": {
+      "min": [
+        -1.47651,
+        -1.47651,
+        2.35436
+      ],
+      "max": [
+        1.47651,
+        1.47651,
+        3.13
+      ],
+      "span": [
+        2.95302,
+        2.95302,
+        0.77564
+      ]
+    }
+  },
+  "pavilion_count": 68,
+  "pavilions": {
+    "1": {
+      "count": 32,
+      "composition": {
+        "十字歇山": 4,
+        "歇山阁": 16,
+        "圆亭": 8,
+        "四角攒尖阁": 4
+      },
+      "zmin_zmax_rmin_rmax_m": [
+        0.1686,
+        0.653,
+        1.526994,
+        1.819052
+      ]
+    },
+    "2": {
+      "count": 16,
+      "composition": {
+        "歇山阁": 8,
+        "圆亭": 8
+      },
+      "zmin_zmax_rmin_rmax_m": [
+        0.794759,
+        1.414542,
+        1.52507,
+        1.825745
+      ]
+    },
+    "3": {
+      "count": 16,
+      "composition": {
+        "抱厦阁": 8,
+        "十字歇山方亭": 8
+      },
+      "zmin_zmax_rmin_rmax_m": [
+        1.704954,
+        2.239553,
+        1.240415,
+        1.589063
+      ]
+    },
+    "5": {
+      "count": 4,
+      "composition": {
+        "方井门楼": 4
+      },
+      "zmin_zmax_rmin_rmax_m": [
+        2.417285,
+        3.051786,
+        0.429951,
+        0.814196
+      ]
+    }
+  },
+  "suspensions": [
+    {
+      "name": "下段吊铁 01",
+      "centre": [
+        0.0,
+        -1.7,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 0.0
+    },
+    {
+      "name": "下段吊铁 02",
+      "centre": [
+        1.202081,
+        -1.202082,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 45.0
+    },
+    {
+      "name": "下段吊铁 03",
+      "centre": [
+        1.7,
+        0.0,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 90.0
+    },
+    {
+      "name": "下段吊铁 04",
+      "centre": [
+        1.202082,
+        1.202081,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 135.0
+    },
+    {
+      "name": "下段吊铁 05",
+      "centre": [
+        0.0,
+        1.7,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 180.0
+    },
+    {
+      "name": "下段吊铁 06",
+      "centre": [
+        -1.202081,
+        1.202082,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 225.0
+    },
+    {
+      "name": "下段吊铁 07",
+      "centre": [
+        -1.7,
+        0.0,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 270.0
+    },
+    {
+      "name": "下段吊铁 08",
+      "centre": [
+        -1.202082,
+        -1.202081,
+        0.4425
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.793
+      ],
+      "azimuth": 315.0
+    },
+    {
+      "name": "上段吊铁 01",
+      "centre": [
+        0.650562,
+        -1.570595,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 22.5
+    },
+    {
+      "name": "上段吊铁 02",
+      "centre": [
+        1.570595,
+        -0.650562,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 67.5
+    },
+    {
+      "name": "上段吊铁 03",
+      "centre": [
+        1.570595,
+        0.650562,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 112.5
+    },
+    {
+      "name": "上段吊铁 04",
+      "centre": [
+        0.650562,
+        1.570595,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 157.5
+    },
+    {
+      "name": "上段吊铁 05",
+      "centre": [
+        -0.650562,
+        1.570595,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 202.5
+    },
+    {
+      "name": "上段吊铁 06",
+      "centre": [
+        -1.570595,
+        0.650562,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 247.5
+    },
+    {
+      "name": "上段吊铁 07",
+      "centre": [
+        -1.570595,
+        -0.650562,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 292.5
+    },
+    {
+      "name": "上段吊铁 08",
+      "centre": [
+        -0.650562,
+        -1.570595,
+        1.218
+      ],
+      "dimensions_m": [
+        0.046,
+        0.018,
+        0.944
+      ],
+      "azimuth": 337.5
+    }
+  ],
+  "mortises": {
+    "井枋 · 贯通卯 01": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 02": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 03": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 04": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 05": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 06": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 07": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    },
+    "井枋 · 贯通卯 08": {
+      "closed": true,
+      "consistent_orientation": true,
+      "through": true,
+      "rim": true,
+      "trim_clear": true
+    }
+  },
+  "strap_clearance": {
+    "下段吊铁 01": {
+      "tests": 14,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 02": {
+      "tests": 15,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 03": {
+      "tests": 14,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 04": {
+      "tests": 15,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 05": {
+      "tests": 14,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 06": {
+      "tests": 15,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 07": {
+      "tests": 14,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "下段吊铁 08": {
+      "tests": 15,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 01": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 02": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 03": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 04": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 05": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 06": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 07": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    },
+    "上段吊铁 08": {
+      "tests": 17,
+      "collision": [],
+      "bore_occlusion": []
+    }
+  },
+  "clearance_meshes": 70,
+  "corner_colonnades": 8,
+  "ruyi": {
+    "内": 80,
+    "外": 80
+  },
+  "painted_bays": 20,
+  "painted_bay_samples": 20,
+  "coffers": {
+    "xy_centres": {
+      "min": [
+        -3.128334,
+        -1.95013,
+        1.279
+      ],
+      "max": [
+        3.128334,
+        1.95013,
+        1.279
+      ],
+      "span": [
+        6.256668,
+        3.900261,
+        0.0
+      ]
+    },
+    "count": 28
+  },
+  "guardians": {
+    "力士 01 · 右擎": {
+      "min": [
+        -1.994077,
+        1.527543,
+        0.246548
+      ],
+      "max": [
+        -1.551688,
+        2.042891,
+        1.324064
+      ],
+      "span": [
+        0.442389,
+        0.515348,
+        1.077516
+      ],
+      "hand_z_max": 1.324064,
+      "hand_above_ring_R_min": 2.396884,
+      "up_to_cuff_mm": 3.198,
+      "down_to_cuff_mm": 0.766,
+      "beam_outer_radius": 2.294576,
+      "ceiling_z": 1.324,
+      "clearance_at_ring_mm": 102.308
+    },
+    "力士 02 · 左擎": {
+      "min": [
+        -2.009302,
+        -2.042049,
+        0.24641
+      ],
+      "max": [
+        -1.583793,
+        -1.610525,
+        1.324169
+      ],
+      "span": [
+        0.42551,
+        0.431523,
+        1.077759
+      ],
+      "hand_z_max": 1.324169,
+      "hand_above_ring_R_min": 2.449233,
+      "up_to_cuff_mm": 2.871,
+      "down_to_cuff_mm": 0.455,
+      "beam_outer_radius": 2.294576,
+      "ceiling_z": 1.324,
+      "clearance_at_ring_mm": 154.657
+    },
+    "力士 03 · 左擎": {
+      "min": [
+        1.596587,
+        1.632484,
+        0.246483
+      ],
+      "max": [
+        2.021586,
+        2.026691,
+        1.324137
+      ],
+      "span": [
+        0.424999,
+        0.394207,
+        1.077655
+      ],
+      "hand_z_max": 1.324137,
+      "hand_above_ring_R_min": 2.453039,
+      "up_to_cuff_mm": 2.476,
+      "down_to_cuff_mm": 1.047,
+      "beam_outer_radius": 2.294576,
+      "ceiling_z": 1.324,
+      "clearance_at_ring_mm": 158.463
+    },
+    "力士 04 · 右擎": {
+      "min": [
+        1.580348,
+        -2.022255,
+        0.246398
+      ],
+      "max": [
+        1.994905,
+        -1.57093,
+        1.323807
+      ],
+      "span": [
+        0.414557,
+        0.451325,
+        1.077409
+      ],
+      "hand_z_max": 1.323807,
+      "hand_above_ring_R_min": 2.471932,
+      "up_to_cuff_mm": 2.617,
+      "down_to_cuff_mm": 0.859,
+      "beam_outer_radius": 2.294576,
+      "ceiling_z": 1.324,
+      "clearance_at_ring_mm": 177.356
+    }
+  },
+  "stars": 1420,
+  "segments": 1198,
+  "validation_result": true,
+  "SHA256": "a4fa270c59e267194a4366f0feffbe905fc6fe4c47f0135c946c40330034bb7a"
+}

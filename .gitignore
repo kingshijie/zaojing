@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.blend
+*.blend[0-9]*
+/rebuild/
+/renders/
+/output/

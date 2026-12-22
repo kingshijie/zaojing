@@ -1,0 +1,7 @@
+# Keep signed-off audit exports and binary assets byte-for-byte intact.
+* text=auto eol=lf
+*.csv -text
+*.npz binary
+*.avif binary
+*.webp binary
+*.jpg binary

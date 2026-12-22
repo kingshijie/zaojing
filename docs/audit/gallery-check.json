@@ -1,0 +1,117 @@
+{
+  "url": "https://mp.visitbeijing.com.cn/a1/4Sjf3QZ9eqi",
+  "file": "arch02.jpg",
+  "image_size": [
+    900,
+    1200
+  ],
+  "exif_mm_35": 24,
+  "exif_diagonal_px": 832.0503,
+  "test": "借展陈内外天花的花心，只解算相机。云枋未参与拟合。照片为另一个发表角度。所有数值均为此图像上的投影，不能当作测绘尺寸。",
+  "reference_envelope_px": [
+    220.0,
+    179.0,
+    739.0,
+    485.0
+  ],
+  "definition": "照片中的首层浅色卷云边缘人工判读，左右上下外接框为近似数值，误差约数像素。模型用卷云木胎环截面包络，忽略不规则小缺口和遮挡。",
+  "coordinate": "从左上起以像素计，向右向下为正。框顺序为左、上、右、下。",
+  "fits": [
+    {
+      "mode": "按 EXIF 等效 24 mm 锁定焦距，允许主点偏移",
+      "model": "pinhole",
+      "landmarks": 30,
+      "rmse_px": 3.086,
+      "camera": [
+        -0.15712613,
+        4.82697375,
+        2.97827122,
+        0.01421429,
+        0.43923202,
+        -0.01178759,
+        832.05217097,
+        460.50061754,
+        476.63466349,
+        0.0
+      ],
+      "camera_fields": [
+        "eye X m",
+        "eye -Y m",
+        "eye -Z m",
+        "roll rad",
+        "pitch rad",
+        "yaw rad",
+        "focal px",
+        "cx px",
+        "cy px",
+        "k1"
+      ],
+      "predicted_envelope_px": [
+        212.72,
+        187.78,
+        744.23,
+        486.64
+      ],
+      "delta_px": [
+        -7.28,
+        8.78,
+        5.23,
+        1.64
+      ],
+      "model_span_px": [
+        531.52,
+        298.86
+      ],
+      "delta_width_percent": 2.41,
+      "delta_height_percent": -2.33
+    },
+    {
+      "mode": "焦距自由拟合，主点约束在图心附近",
+      "model": "pinhole",
+      "landmarks": 30,
+      "rmse_px": 2.895,
+      "camera": [
+        -0.14241443,
+        5.331874,
+        3.22893068,
+        0.0134702,
+        0.36558672,
+        -0.01400495,
+        885.49640975,
+        463.68935035,
+        543.75075932,
+        0.0
+      ],
+      "camera_fields": [
+        "eye X m",
+        "eye -Y m",
+        "eye -Z m",
+        "roll rad",
+        "pitch rad",
+        "yaw rad",
+        "focal px",
+        "cx px",
+        "cy px",
+        "k1"
+      ],
+      "predicted_envelope_px": [
+        218.02,
+        198.0,
+        735.75,
+        486.89
+      ],
+      "delta_px": [
+        -1.98,
+        19.0,
+        -3.25,
+        1.89
+      ],
+      "model_span_px": [
+        517.73,
+        288.89
+      ],
+      "delta_width_percent": -0.25,
+      "delta_height_percent": -5.59
+    }
+  ]
+}

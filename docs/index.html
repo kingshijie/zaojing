@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121311">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>天宫藻井 · 隆福寺万善正觉殿明间</title>
+<meta name="description" content="沿着六层云枋看 68 座楼阁，放大星图中的 1,420 颗星。浏览隆福寺天宫藻井的数字复建、实物对照与建模依据。"><meta property="og:type" content="website"><meta property="og:title" content="天宫藻井 · 隆福寺万善正觉殿明间"><meta property="og:description" content="沿着六层云枋看 68 座楼阁，放大星图中的 1,420 颗星。浏览隆福寺天宫藻井的数字复建、实物对照与建模依据。"><meta property="og:url" content="https://kingshijie.github.io/zaojing/"><meta property="og:image" content="https://kingshijie.github.io/zaojing/assets/film.jpg"><meta property="og:image:alt" content="仰望隆福寺天宫藻井，数字复建画面"><style>
+:root{
+ --paper:#f0e9dc;--muted:#ada99d;--ink:#131412;--black:#080907;--edge:#32332d;--media:#0b0c0a;
+ --mark:#d4b17d;--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;
+ --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+ --gap:clamp(22px,2.4vw,50px);--strip:clamp(88px,12.3vh,126px);--th:calc(var(--strip) - 28px);--head:clamp(64px,8.6vh,84px);
+ font-family:var(--sans);background:var(--black);color:var(--paper);font-synthesis:none;font-size:15px;
+ -webkit-font-smoothing:antialiased;-webkit-text-size-adjust:none
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p,article,ol{margin:0}
+a,button{display:inline-flex;align-items:center;gap:9px;cursor:pointer;color:inherit;outline-offset:4px;text-decoration:none;border:0;background:none;font:inherit;padding:0;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,border-color .2s}
+a:focus-visible,button:focus-visible,#stage:focus-visible{outline:2px solid var(--mark);outline-offset:-2px}
+a:hover,button:hover{color:var(--mark)}button[disabled]{cursor:default;opacity:.32}
+button svg,a svg{display:block;flex-shrink:0;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55}
+button svg,a:not(.brand) svg{width:18px;height:18px}
+.defs{position:absolute;top:0;height:0;width:0;pointer-events:none}
+.page{height:100vh;height:100dvh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:var(--head) minmax(0,1fr) var(--strip);overflow:hidden}
+header{display:flex;align-items:center;padding:0 var(--gap);background:var(--ink);border-bottom:1px solid var(--edge)}
+header nav{margin-left:auto;display:flex;gap:clamp(21px,2.5vw,55px);font-size:14px;line-height:1.5;align-items:center}
+header button,header a{min-height:42px}
+.brand{gap:16px}.brand svg{color:var(--mark);stroke-width:1.05}
+.brand strong{font-family:var(--serif);font-size:clamp(25px,2.1vw,36px);letter-spacing:.14em;font-weight:600;line-height:1.15}
+.identity{display:grid;align-content:center;border-left:1px solid #4a4a42;padding-left:21px;margin-left:18px;font-size:12px;letter-spacing:.1em;color:#ded9ca;line-height:1.72}
+.identity span+span{color:var(--muted)}
+header a.model{padding-left:clamp(12px,2.2vw,44px);position:relative;color:var(--mark)}
+a.model:before{content:"";position:absolute;left:0;height:46%;width:1px;background:#484841}
+header a.model .dir{width:14px;height:14px}
+header a.model:hover{color:white}
+main{min-width:0;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) clamp(320px,26.6vw,468px);background:var(--media)}
+.exhibit{position:relative;min-height:0;min-width:0;overflow:hidden;isolation:isolate}
+#stage{touch-action:none;user-select:none;-webkit-user-select:none;cursor:zoom-in;position:absolute;inset:0;overflow:hidden}
+#stage.drag{cursor:grabbing}#stage.on{cursor:grab}#stage.drag.on{cursor:grabbing}
+#work,#cutlines{max-width:none;height:auto;position:absolute;display:block;top:0;left:0;transform-origin:0 0;pointer-events:none;user-select:none;-webkit-user-drag:none}
+#analysis[hidden],#mapmenu[hidden],#cutlines[hidden]{display:none}
+#analysis,#mapmenu{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin-top:14px;color:var(--mark);font-size:13px;letter-spacing:.03em}
+#trace{font:inherit;border:1px solid #81765e;border-radius:2px;padding:7px 12px}
+#trace[aria-pressed=true]{background:var(--mark);color:#1d1c1b}
+#analysis a:hover,#mapmenu a:hover,#trace:hover{color:white}
+#stage.traced #work{filter:brightness(.61) saturate(.65)!important}
+#work.change{animation:film .36s both ease-out}
+@keyframes film{0%{opacity:.17;filter:brightness(.84)}100%{opacity:1;filter:brightness(1)}}
+#hint{position:absolute;bottom:19px;left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap;background:#181914df;padding:9px 14px;border-radius:3px;pointer-events:none}
+#hint:empty{display:none}
+.modeNote{position:absolute;left:20px;top:20px;writing-mode:vertical-rl;font:12px var(--serif);line-height:1.4;letter-spacing:.16em;color:var(--muted);opacity:.75;pointer-events:none}
+.exhibit.full .modeNote,.exhibit.covered .modeNote{display:none}
+.zoom{display:flex;position:absolute;z-index:3;gap:0;align-items:center;bottom:18px;left:20px;
+ background:rgba(23,24,21,.92);border:1px solid #45453c;border-radius:4px;backdrop-filter:blur(13px)}
+.zoom button,#leave,.walk button{height:38px;min-width:38px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.zoom button:hover,#leave:hover,.turns button:hover,.walk button:hover{background:#ffffff0f}
+.zoom button svg{width:16px;height:16px}
+.zoom i{height:15px;background:#48483f;width:1px;margin:0 4px}
+#actual{min-width:53px;font-size:13px}
+.walk,#leave{display:none}
+aside{min-height:0;background:var(--ink);border-left:1px solid var(--edge);display:flex;flex-direction:column;overflow:auto;min-width:0;gap:0;padding:clamp(16px,3.15vh,40px) var(--gap) clamp(20px,3.1vh,42px);scrollbar-width:thin;scrollbar-color:#64645a transparent}
+.turn{display:flex;align-items:center;height:42px;flex:0 0 42px;font-variant-numeric:tabular-nums}
+.turns{display:flex;gap:8px;margin-left:auto}
+.turns button{height:39px;width:41px;display:grid;border:1px solid #46463d;place-items:center;border-radius:3px}
+.turns button svg{width:17px;height:17px}
+#num{font-family:var(--serif);font-size:34px;color:var(--mark);letter-spacing:.033em;line-height:1}
+.total{font-size:13px;letter-spacing:.04em;color:var(--muted);margin-left:10px;transform:translateY(3px)}
+article{margin:clamp(20px,5vh,69px) 0 clamp(14px,2.9vh,33px)}
+.tag{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.18em;line-height:1.4;color:var(--mark)}
+.mark{display:inline-block;background:#766244;width:36px;height:1px}
+h1{font:600 clamp(24px,1.99vw,34px)/1.46 var(--serif);letter-spacing:.04em;text-wrap:balance;margin:.4em 0 .55em}
+#desc,#extra{text-align:justify;text-wrap:pretty}
+#desc{color:#d4d0c5;font-size:clamp(14px,1.08vw,18px);line-height:1.93;font-weight:400}
+#extra{font-size:clamp(13px,.96vw,15px);line-height:1.84;margin-top:1.03em;color:var(--muted)}
+.related{margin-top:auto;margin-bottom:clamp(20px,3.55vh,52px)}
+.related h2{font-size:12px;letter-spacing:.14em;color:var(--muted);margin-bottom:.65em;font-weight:400}
+#links button{width:100%;font-size:clamp(13px,.99vw,16px);text-align:left;height:clamp(38px,5.04vh,56px);border-top:1px solid #373831;gap:12px}
+#links button:last-child{border-bottom:1px solid #373831}
+#links button span{flex-shrink:0;font-family:var(--serif);color:var(--mark);font-size:1.12em}
+#links button svg{margin-left:auto;width:16px;color:var(--muted);transition:transform .27s}
+#links button:hover svg{transform:translateX(3px);color:var(--mark)}
+.meta{display:flex;align-items:baseline;justify-content:space-between;color:var(--muted);font-size:12px;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+#original{margin-top:12px;font-size:14px;gap:14px;justify-content:space-between;background:#d3b584;width:100%;height:clamp(42px,5.61vh,56px);color:#1b160f;font-weight:600;padding:0 18px;border-radius:2px}
+#original span{font-size:12px;letter-spacing:.045em;opacity:.73;margin-right:auto;font-weight:400}
+#original:hover{background:#e0c89e}
+#scrollbox{background:#10110f;border-top:1px solid var(--edge);display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;overflow:hidden}
+#scrollbox>button{display:grid;place-items:center;height:100%;width:100%;color:#c5c4ba}
+#scrollbox>button:hover{background:#191b18}
+#strip{overflow:auto hidden;display:flex;gap:10px;scrollbar-width:none;overscroll-behavior-x:contain;height:100%;align-items:center;padding:0 2px}
+#strip::-webkit-scrollbar,#filters::-webkit-scrollbar{display:none}
+#strip button{flex:none;height:var(--th);width:calc(var(--th) * 1.38);position:relative;opacity:.61;transition:opacity .35s;display:block}
+#strip img{display:block;width:100%;height:100%;object-fit:cover;border-radius:1px}
+#strip .n{position:absolute;bottom:0;left:0;padding:3px 6px;line-height:1.3;font-size:11px;letter-spacing:.04em;background:rgba(10,10,8,.84);color:#faf7ef;font-variant-numeric:tabular-nums}
+#strip [aria-current="true"],#strip button:hover{opacity:1}
+#strip [aria-current="true"]{outline:2px solid var(--mark);outline-offset:1px}
+#strip [aria-current="true"] .n{background:var(--mark);color:#191a16;font-weight:600}
+.page.wide{display:block}
+.page.wide header,.page.wide aside,.page.wide #scrollbox{display:none}
+.wide main,.wide .exhibit{display:block;width:100%;height:100%;background:#050604}
+.wide .walk{display:contents}
+.wide #leave,.wide .walk button{display:grid;position:absolute;backdrop-filter:blur(10px);background:#191a1799;top:50%;transform:translateY(-50%);z-index:3;border:1px solid #fff1;height:44px;width:44px;border-radius:2px}
+.wide #leave{top:20px;right:20px;transform:none}
+.wide .wl{left:20px}.wide .wr{right:20px}.wide .modeNote{display:none}
+.wide .zoom{opacity:.8}.wide .zoom:hover{opacity:1}
+dialog{background:#181916;color:var(--paper);border:1px solid #3d3e36;border-radius:4px;margin:auto;padding:0;width:min(1210px,92vw);max-height:88vh;max-height:88dvh;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column;animation:reveal .24s ease-out}
+@keyframes reveal{from{transform:translateY(8px);opacity:.65}to{transform:translateY(0);opacity:1}}
+dialog::backdrop{background:#020300c9;backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;padding:18px var(--gap);gap:18px;border-bottom:1px solid #383931}
+.bar h2{font:600 24px var(--serif);letter-spacing:.08em}
+.bar small{font-size:13px;color:var(--muted)}
+.bar button{margin-left:auto;width:40px;height:40px;display:grid;place-items:center}
+#filters{display:flex;gap:clamp(18px,2.4vw,39px);overflow-x:auto;flex-shrink:0;font-size:14px;scrollbar-width:none;padding:0 var(--gap);border-bottom:1px solid var(--edge)}
+#filters button{white-space:nowrap;flex:none;height:53px;padding-top:2px;color:#b8b5a8;border-bottom:2px solid transparent}
+#filters button[aria-pressed=true]{color:var(--mark);border-color:currentColor}
+#catalog{padding:var(--gap);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:25px 18px;overflow-y:auto;min-height:0;scrollbar-color:#6e685c transparent}
+#catalog button{display:block;text-align:left;align-self:start;min-width:0}
+#catalog picture{display:block;width:100%;aspect-ratio:1.45;background:#0a0b09;overflow:hidden;margin-bottom:10px}
+#catalog img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .32s ease}
+#catalog button:hover img{transform:scale(1.04)}
+#catalog .l{font-size:14px;line-height:1.65}#catalog .l b{font:18px var(--serif);color:var(--mark);margin-right:10px}
+#catalog button[aria-current="true"] picture{outline:2px solid var(--mark);outline-offset:2px}
+#study{max-width:708px}
+.reading{padding:24px var(--gap) 34px;overflow:auto;font-size:15px;line-height:1.9;scrollbar-color:#6e685c transparent;color:#d2d0c6}
+.reading h3{font:600 24px/1.5 var(--serif);margin-bottom:12px;color:var(--paper)}
+.reading h4{margin:26px 0 8px;color:var(--mark);font-weight:500;font-size:17px}
+.reading ol{padding-left:1.5em;line-height:1.76}
+.reading li{margin:7px 0}
+.reading a{display:inline;color:var(--paper);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#756546}
+.reading a:hover{color:var(--mark)}
+.rows{display:grid}
+.rows button{display:grid;grid-template-columns:26px 1fr auto;min-height:42px;text-align:left;gap:10px;border-bottom:1px solid #383a33;font-size:15px}
+.rows b{font-family:var(--serif);color:var(--mark)}.rows em{font-size:13px;color:var(--muted);font-style:normal}
+.aux{border-top:1px solid #3b3c34;margin-top:24px;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px 19px;font-size:14px}
+@media(min-width:1900px){
+ main{grid-template-columns:minmax(0,1fr) clamp(440px,23.4vw,620px)}
+ :root{--gap:2.3vw;--strip:clamp(122px,12.5vh,196px)}
+}
+@media(max-height:765px) and (min-width:801px){
+ :root{--head:58px;--strip:85px;--th:59px}
+ .brand svg{width:37px;height:37px}
+ article{margin:18px 0}aside{padding-top:15px;padding-bottom:18px}
+ .turn{height:34px;flex-basis:34px}.turns button{height:34px;width:36px}
+ #desc,#extra{line-height:1.72}#desc{font-size:14px}#extra{font-size:13px;margin-top:10px}
+ h1{font-size:24px;margin:.31em 0 .4em}.related{margin-bottom:16px}
+ #links button{height:35px}.related h2{margin-bottom:5px}
+ .meta{font-size:11px}#original{height:39px;margin-top:8px}
+}
+@media(max-width:1080px){
+ :root{--gap:22px}
+ .brand{gap:10px}.identity{font-size:11px;margin-left:14px;padding-left:14px}
+ header nav{gap:20px;font-size:13px}
+ .zoom{left:11px;bottom:12px}.modeNote{left:10px;top:12px}
+}
+@media(min-width:801px) and (max-width:906px){
+ .identity{display:none}.related h2{display:none}main{grid-template-columns:minmax(0,1fr) 296px}
+}
+@media(max-width:800px){
+ :root{--gap:18px;--head:59px;--strip:76px;--th:54px}
+ .page:not(.wide){height:auto;min-height:100svh;grid-template-rows:var(--head) auto var(--strip)}
+ header{padding:0 15px}.brand svg{width:31px;height:31px}.brand strong{letter-spacing:.07em;font-size:22px}
+ .identity,.modeNote{display:none}header nav{gap:18px;font-size:13px}header nav button{gap:6px}
+ main{display:grid;grid-template-columns:1fr;grid-template-rows:clamp(365px,calc(100svh - 354px),900px) auto}
+ .turns button{width:37px;height:37px}.turns{gap:6px}
+ aside{border:0;border-top:1px solid var(--edge);padding:13px 18px 12px;overflow:visible;position:relative;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 42px;gap:14px}
+ .turn{display:flex;justify-content:space-between;grid-column:1/-1;grid-row:1;align-items:flex-start;height:38px;pointer-events:none;z-index:1}
+ .turns button{pointer-events:auto}#num{font-size:24px}.total{font-size:12px;margin-left:7px;margin-top:3px;margin-right:auto}
+ article{grid-row:1;grid-column:1/-1;margin:0;min-width:0}
+ .tag{margin-left:94px;line-height:26px;font-size:12px}.tag .mark{width:21px}
+ h1{font-size:clamp(21px,4.3vw,29px);line-height:1.41;margin:7px 0 4px}
+ #desc{font-size:14px;line-height:1.65}
+ #extra{margin-top:5px;font-size:12px;line-height:1.65}
+ .technical{grid-row:2;grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px}
+ .meta{display:grid;gap:3px;font-size:11px}.meta span+span{font-size:11px}
+ #original{width:auto;min-width:143px;padding:0 11px;margin:0;height:38px;gap:8px;font-size:13px}#original span{font-size:11px}
+ .related{display:none}
+ #scrollbox{grid-template-columns:25px minmax(0,1fr) 25px}#scrollbox button svg{width:14px}
+ #strip{gap:8px}
+ .zoom{left:50%;bottom:9px;transform:translateX(-50%)}.zoom button{min-width:40px;height:36px}
+ #hint{bottom:55px}#catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ header a.model{padding-left:0}header a.model:before,.model span,.model .dir{display:none}
+ header a.model svg{width:21px;height:21px}
+ header nav{gap:15px}.brand{gap:7px}.brand strong{font-size:21px}
+ header button svg{display:none}#toc svg{display:block}
+ #catalog{grid-template-columns:1fr 1fr;gap:18px 12px}
+ #catalog .l{font-size:12px}#catalog .l b{font-size:14px;margin-right:6px}
+ #catalog picture{aspect-ratio:1.19}
+ .reading{font-size:14px}.reading h3{font-size:20px}.reading h4{font-size:16px}
+ dialog{width:calc(100vw - 22px);max-width:none;max-height:94dvh}
+ .bar{padding:10px var(--gap)}.bar h2{font-size:21px}
+ .rows button{font-size:14px}
+ .wide #leave{right:10px;top:10px}.wide .wl{left:6px}.wide .wr{right:6px}
+ .wide .walk button{width:33px;height:42px}
+}
+@media(max-width:380px){
+ header{padding:0 12px}header nav{gap:11px;font-size:12px}#toc svg{display:none}
+ .brand strong{font-size:19px}aside{padding-left:14px;padding-right:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+@media(max-width:1150px){.identity{display:none}}
+@media(max-width:675px){.pavilion svg{display:none!important}header nav{gap:15px}}
+@media(max-width:575px){header a.model{padding-left:0}header a.model:before,.model span,.model .dir{display:none}header nav{gap:11px;font-size:13px}header button svg{display:none!important}}
+@media(max-width:445px){header{padding:0 12px}header nav{gap:11px;font-size:12px}.brand{gap:7px}.brand strong{font-size:19px}header a.model{display:none}}
+@media(max-width:340px){header{padding:0 10px}header .brand svg{display:none}header nav{gap:8px}}
+
+header .compareLink{color:#f0d5a7;border:1px solid #91764f;border-radius:3px;min-height:36px;padding:7px 14px;line-height:1.25;white-space:nowrap}
+header .compareLink:hover{color:#11130f;background:var(--mark)}
+header nav{gap:clamp(18px,2.1vw,38px)}
+header nav button,header nav a{white-space:nowrap}
+@media(max-width:850px){header nav{gap:14px}header .compareLink{padding:6px 10px}header .compareLink svg{display:none}}
+@media(max-width:675px){header nav{gap:12px}header nav button svg,header nav a svg{display:none!important}.suffix{display:none}header .compareLink{min-height:34px;padding:5px 8px}header nav{font-size:13px}}
+@media(max-width:445px){.brand strong{font-size:18px}.brand svg{width:26px;height:26px}header nav{gap:11px;font-size:12px}header button,header a{min-height:36px}header .compareLink{padding:5px 7px}}
+@media(max-width:369px){header{padding:0 9px}header .brand svg{display:none}header nav{gap:8px}.brand strong{font-size:17px}header .compareLink{padding:4px 5px}}
+@media(max-width:300px){header nav #basis{display:none}}
+</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+ <symbol id="i-papers" viewBox="0 0 24 24"><path d="M3 4h5a4 4 0 0 1 4 4v13a4 4 0 0 0-4-4H3zM21 4h-5a4 4 0 0 0-4 4v13a4 4 0 0 1 4-4h5z"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="m15.5 4-8 8 8 8"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="m8.5 4 8 8-8 8"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="i-open" viewBox="0 0 24 24"><path d="M6 18 19 5M7 5h12v12"/></symbol>
+ <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/><rect x="8" y="8" width="8" height="8"/></symbol>
+ <symbol id="i-in" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+ <symbol id="i-out" viewBox="0 0 24 24"><path d="M3 12h18"/></symbol>
+ <symbol id="i-wide" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M5 10h-2v10h18V10h-2M12 2v13m-5-5 5 5 5-5"/></symbol>
+ <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3.5 7.5 12 12l8.5-4.5M12 12v9"/></symbol>
+ <symbol id="i-cross" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM12 2v20"/></symbol>
+</svg>
+<div class="page" id="page">
+ <header>
+  <a href="#01" id="brand" class="brand" aria-label="天宫藻井，返回正仰图">
+    <svg width="44" height="44" viewBox="-25 -25 50 50" aria-hidden="true"><g fill="none" stroke="currentColor">
+    <rect x="-21" y="-21" width="42" height="42" stroke-width="1.15"/>
+    <path d="M-21-10l11-11M10-21l11 11m0 20-11 11m-20 0-11-11M-21-17h4v-4m34 0v4h4m0 34h-4v4m-34 0v-4h-4"/>
+    <circle r="17.65"/><circle r="14.1" stroke-width="2.9" stroke-dasharray="1.2 1.57"/><circle r="11"/>
+    <rect x="-7" y="-7" width="14" height="14" transform="rotate(45)"/><path d="M-3.7-3.7h7.4v7.4h-7.4z"/><circle r="1.15" fill="currentColor"/></g></svg>
+    <strong>天宫藻井</strong>
+  </a>
+  <div class="identity"><span>明代 · 隆福寺万善正觉殿明间</span><span>北京古代建筑博物馆藏</span></div>
+  <nav aria-label="目录与资料">
+    <button id="toc" title="全部图版" aria-label="图版目录"><svg><use href="#i-grid"/></svg><span>图版<span class="suffix">目录</span></span></button>
+    <a class="pavilion" href="pavilions.html" title="按编号查看六十八座楼阁" aria-label="楼阁定位"><svg><use href="#i-cross"/></svg><span>楼阁<span class="suffix">定位</span></span></a>
+    <button id="basis" title="查看复建依据" aria-label="复建依据"><svg><use href="#i-papers"/></svg><span><span class="suffix">复建</span>依据</span></button>
+    <a class="compareLink" id="compareLink" href="compare.html#film" aria-label="实物照片与渲染对照"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.8" y="4.4" width="18.4" height="15.2" rx="1.25"/><path d="M12 1.8v20.4M5.5 12h3m7 0h3m-11-2-2 2 2 2m9-4 2 2-2 2"/></svg><span>实物对照</span></a>
+  </nav>
+ </header>
+ <main>
+   <section class="exhibit" aria-label="图版浏览">
+    <div id="stage" tabindex="0" role="group" aria-label="放大图版，滚轮缩放，拖动平移。方向键切换图版。">
+      <img id="work" alt="" draggable="false" decoding="async">
+      <img id="cutlines" alt="" draggable="false" data-file="audit/section-lines.svg" hidden>
+      <div id="hint" role="status"></div>
+    </div>
+    <span class="modeNote">研究性复建 · Cycles</span>
+    <div class="zoom" aria-label="缩放工具">
+     <button type="button" id="minus" aria-label="缩小" title="缩小　−"><svg><use href="#i-out"/></svg></button>
+     <button type="button" id="actual" aria-label="原始像素" title="原始像素　1">100%</button>
+     <button type="button" id="plus" aria-label="放大" title="放大　+"><svg><use href="#i-in"/></svg></button>
+     <i></i>
+     <button type="button" id="fit" aria-label="适合窗口" title="适合窗口　0"><svg><use href="#i-fit"/></svg></button>
+     <button type="button" id="wide" aria-label="沉浸查看" title="沉浸查看　F" aria-pressed="false"><svg><use href="#i-wide"/></svg></button>
+    </div>
+    <div class="walk"><button class="wl" data-step="-1" aria-label="上一图"><svg><use href="#i-left"/></svg></button><button class="wr" data-step="1" aria-label="下一图"><svg><use href="#i-right"/></svg></button></div>
+    <button id="leave" title="退出沉浸查看　Esc" aria-label="退出沉浸查看"><svg><use href="#i-close"/></svg></button>
+   </section>
+   <aside>
+     <div class="turn">
+      <span id="num"></span><span class="total"> &nbsp;号</span>
+      <div class="turns">
+       <button data-step="-1" title="上一图　←" aria-label="上一图"><svg><use href="#i-left"/></svg></button>
+       <button data-step="1" title="下一图　→" aria-label="下一图"><svg><use href="#i-right"/></svg></button>
+      </div>
+     </div>
+     <article id="plate" aria-live="polite" aria-atomic="true">
+       <div class="tag"><span id="chapter"></span><span class="mark"></span></div>
+       <h1 id="title"></h1>
+       <p id="desc"></p>
+       <p id="extra"></p>
+       <div id="mapmenu" hidden><a href="stars.html">在星图上定位 1,420 颗金星 ↗</a></div>
+       <div id="analysis" hidden><button id="trace" aria-pressed="false" title="叠加或隐藏纵剖交线　S">叠加剖面线</button><a href="audit/section.svg" target="_blank" rel="noopener">看标高图 ↗</a></div>
+     </article>
+     <section class="related"><h2>关联图版</h2><div id="links"></div></section>
+     <footer class="technical">
+       <div class="meta"><span id="dimensions"></span><span id="optics"></span></div>
+       <a id="original" href="#" target="_blank" rel="noopener">单独看图<span>AVIF</span><svg><use href="#i-open"/></svg></a>
+     </footer>
+   </aside>
+ </main>
+ <div id="scrollbox">
+   <button aria-label="向前一组" id="back"><svg><use href="#i-left"/></svg></button>
+   <nav id="strip" aria-label="图版缩略图"></nav>
+   <button aria-label="向后一组" id="more"><svg><use href="#i-right"/></svg></button>
+ </div>
+</div>
+<dialog id="directory" aria-labelledby="catalogHeading">
+ <div class="bar"><h2 id="catalogHeading">图版目录</h2><small>11 幅</small><button aria-label="关闭目录" data-close><svg><use href="#i-close"/></svg></button></div>
+ <div id="filters" role="group" aria-label="筛选图版"></div>
+ <div id="catalog"></div>
+</dialog>
+<dialog id="study" aria-labelledby="methodHeading">
+ <div class="bar"><h2 id="methodHeading">复建依据</h2><button aria-label="关闭资料" data-close><svg><use href="#i-close"/></svg></button></div>
+ <div class="reading">
+ <h3>隆福寺万善正觉殿明间藻井</h3>
+ <p>明代原构经历拆藏、损失和修复。本模型表现北京古代建筑博物馆独立展架上的现状，保留旧彩、补木和缺绘。图版均由同一套三维网格渲染。图录收录 11 幅主图和 1 幅楼阁分列图，沿用建模工程的机位编号。</p>
+ <p><a href="compare.html#film">对照实物照片 ↗</a>　<a href="assets/overview.avif" target="_blank" rel="noopener">一页看全图 ↗</a>　<a href="stars.html">星图定位 ↗</a></p>
+ <h4>从下向上看</h4>
+ <div class="rows">
+ <button data-go="9"><b>一</b><span>五踩如意斗栱 · 平廊</span><em>32 座</em></button>
+ <button data-go="6"><b>二</b><span>起伏云枋 · 五间爬廊</span><em>16 座</em></button>
+ <button data-go="30"><b>三</b><span>抱厦阁 · 方亭</span><em>16 座</em></button>
+ <button data-go="3"><b>四</b><span>丹绿卷云</span><em>过渡层</em></button>
+ <button data-go="20"><b>五</b><span>四角方井 · 门楼</span><em>4 座</em></button>
+ <button data-go="27"><b>六</b><span>盖井 · 八边明镜</span><em>1,420 星</em></button>
+ </div>
+ <p><a href="pavilions.html">查看 68 座楼阁的方位、立面与尺寸 ↗</a></p>
+ <h4>哪些尺寸可以核对</h4>
+ <p>以刊载的修复剖面与仰视图为主，结合直径 3.4 米的吊挂圆、约 1.2 米的方井和边长 0.755 米的星图板定位。模型六层井体高约 3.14 米，与部分资料所称通高约 4 米有差异。尚无同一测量基准的原始测绘可消除差异。</p>
+ <h4>哪些部分含有推定</h4>
+ <p>雕花深度、背面、局部连接、甲衣细节和磨损按公开影像推定。外阳马 20 幅画板中有 12 幅依据实物局部，8 幅由同组展屏画样推配，天文图星位与连线由刊载摹本拟合。照明与曝光按观察任务设置。工程未经现场扫描、标准色卡或馆方验收。</p>
+ <p>以另一张远景中的 30 个花心定位相机。根据两种焦距设置，首层卷云的投影宽度比照片多 2.41% 或少 0.25%。这个差值只描述照片上的轮廓。</p>
+ <h4>主要资料</h4>
+ <ol><li><a href="https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/10864876/2020091610092633177.pdf#page=39" target="_blank" rel="noopener">李小涛《馆藏隆福寺藻井的修复与陈列》，《北京文博》1999 年第 2 期，第 33–35 页</a></li>
+<li><a href="https://dbsqp.com/article/87483" target="_blank" rel="noopener">张磊《明代官式建筑中的藻井艺术》，图 5–7 及相关尺寸</a></li>
+<li><a href="https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8" target="_blank" rel="noopener">北京旅游网《相约博物馆（六十五）》正仰、斜角与力士近照</a></li>
+<li><a href="https://blog.sina.com.cn/s/blog_485b09aa0102vwea.html" target="_blank" rel="noopener">颐和吴老《隆福寺正觉殿藻井之建筑篇》逐层细部照片</a></li>
+<li><a href="https://mp.visitbeijing.com.cn/a1/4SolRLZnsRr" target="_blank" rel="noopener">北京旅游网《相约博物馆（八十二）》展板及诸天画样</a></li>
+<li><a href="https://mp.visitbeijing.com.cn/a1/4Sjf3QZ9eqi" target="_blank" rel="noopener">北京旅游网《相约博物馆（八十一）》展厅远景，用于第三视角对照</a></li>
+<li><a href="https://wwj.beijing.gov.cn/bjww/362760/362767/2017nbwgwspzs/556429/index.html" target="_blank" rel="noopener">北京市文物局《隆福寺藻井》影像</a></li>
+<li><a href="https://www.chinanews.com.cn/cul/shipin/cns-d/2026/06-12/news1057783.shtml" target="_blank" rel="noopener">中新视频《仰望天宫藻井中千年前的星空》</a></li>
+<li><a href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202609/t20260921_4873640.html" target="_blank" rel="noopener">首都之窗《高清像素下的天宫藻井有多绝》八边板尺寸</a></li>
+<li><a href="https://www.cdstm.cn/museum/zphc/hxzg2017x/art/2017/art_80927f6ef64e4afc9a9105e1c88e7a29.html" target="_blank" rel="noopener">中国科学技术馆的星图说明</a></li>
+<li><a href="https://vr-d.com/pdf-file/%E5%A4%A9%E6%96%87%2F%E4%B8%AD%E5%9B%BD%E5%8F%A4%E6%98%9F%E5%9B%BE_%E9%99%88%E7%BE%8E%E4%B8%9C%E4%B8%BB%E7%BC%96.pdf#page=14" target="_blank" rel="noopener">《中国古星图》彩图版 7-1、7-2 及伊世同的研究</a></li>
+<li><a href="https://www.visitbeijing.com.cn/article/48b5cCHjUOB?device=amp" target="_blank" rel="noopener">北京旅游网《北京秘境》关于通高的公开说法</a></li></ol>
+ <h4>浏览与比较</h4>
+ <p>单击放大，拖动平移。也可用滚轮或双指缩放。按左右方向键翻图，按 1 查看原始像素，按 0 适合窗口，按 F 隐藏侧栏，按 Esc 返回。选「实物对照」可在照片和渲染之间拖动、叠合或并排查看。影片对照可离线查看，其余六个角度按需从原站读取照片。</p>
+ <div class="aux"><a href="https://github.com/kingshijie/zaojing" target="_blank" rel="noopener">GitHub 源码 ↗</a><a href="https://github.com/kingshijie/zaojing/releases/latest" target="_blank" rel="noopener">下载 Blender 工程 ↗</a><a href="notes.html">复建依据全文</a><a href="compare.html#wide">广角复核</a><a href="audit/roof-plan.svg" target="_blank" rel="noopener">分层位置图</a><a href="audit/section.svg" target="_blank" rel="noopener">纵剖标高图</a><a href="pavilions.html">逐座看楼阁</a><a href="stars.html">星图定位</a><a href="assets/studies.avif" target="_blank" rel="noopener">试渲对照</a><a href="audit/sources.csv" download>资料目录</a><a href="audit/pavilions.csv" download>楼阁清单</a><a href="audit/murals.csv" download>画板依据</a><a href="audit/stars.csv" download>星点表</a></div>
+ </div>
+</dialog>
+<noscript><p>请启用 JavaScript 查看图录，或直接浏览 plates 目录中的图片。</p></noscript>
+<script type="application/json" id="manifest">[{"id":1,"title":"正仰 · 天宫藻井","section":"总览","lens":20.08,"width":4096,"height":4096,"previewWidth":4096,"full":"assets/01.avif","preview":"assets/01.avif","thumb":"assets/01.webp","story":"正下方仰望，外框由方入圆，井心又收成一座小方井。沿四角托木向内看，可以找到四尊持不同姿态的力士。","detail":"从下向上，楼阁分布在第一、二、三、五层。","see":[29,2]},{"id":2,"title":"斜仰 · 层阁与云枋","section":"总览","lens":47.71599,"width":4096,"height":3474,"previewWidth":4096,"full":"assets/02.avif","preview":"assets/02.avif","thumb":"assets/02.webp","story":"从边缘斜仰，近侧楼阁朝向观者，远侧可以看到内檐。两列如意斗栱夹着底部一道卷云，向上接入起伏的爬廊。","detail":"井外的放射状木肋之间，分置二十段曲面画板。","see":[6,3]},{"id":3,"title":"逆向斜仰 · 补木与漆层","section":"总览","lens":57.59737,"width":4096,"height":3074,"previewWidth":4096,"full":"assets/03.avif","preview":"assets/03.avif","thumb":"assets/03.webp","story":"换到另一侧，能分辨一层檐下的深色残漆、露出的灰白地仗，以及成片未施彩的补配木件。","detail":"修补范围参考多个时期的照片，具体分界仍有推定。","see":[9,6]},{"id":6,"title":"侧看两重楼阁","section":"首层","lens":57.69123,"width":4096,"height":2733,"previewWidth":4096,"full":"assets/06.avif","preview":"assets/06.avif","thumb":"assets/06.webp","story":"两道卷云之间，重檐楼阁背靠画板排列。近看第一层，再沿上层高低交替的栏板寻找相邻的方阁与圆亭。","detail":"楼阁设有独立的檐瓦、翼角、柱身和斗栱网格。","see":[9,3]},{"id":9,"title":"三阁 · 新旧木色","section":"首层","lens":112.88,"width":4096,"height":2702,"previewWidth":4096,"full":"assets/09.avif","preview":"assets/09.avif","thumb":"assets/09.webp","story":"中央为四角攒尖阁，两侧接重檐歇山。焦点落在横向的花楣、檐下小斗栱与补木的交界处。","detail":"同一段的历史照片色温差异较大，色彩采用现场照片作参照。","see":[20,6]},{"id":20,"title":"方井 · 四角斜托","section":"五六层","lens":44.0,"width":4096,"height":3277,"previewWidth":4096,"full":"assets/20.avif","preview":"assets/20.avif","thumb":"assets/20.webp","story":"对准方井的一条对角线，正中是古天文图。方井外侧依次露出缺绘木板、星宿残画、暗色梁枋与丹绿卷云。","detail":"中心板为八边形，实装视角受圆框和方井遮挡。","see":[27,29]},{"id":23,"title":"托井力士 · 丙","section":"力士","lens":132.99474,"width":4096,"height":5461,"previewWidth":4096,"full":"assets/23.avif","preview":"assets/23.avif","thumb":"assets/23.webp","story":"从蓝白云托下仰望，朱色腹甲、白地花饰和握空的拳头处在同一侧。上举的腕甲外缘有一条翻卷的袖带。","detail":"托掌采用安装照中可见的轮廓。模型集合编号为 01。","see":[28,27]},{"id":27,"title":"图版 · 八边星图","section":"分件图","lens":null,"width":4096,"height":4096,"previewWidth":4096,"full":"assets/27.avif","preview":"assets/27.avif","thumb":"assets/27.webp","story":"单独取出明镜，观察八边木胎、六道圆规、二十八宿分线与金星。周缘残字沿圆弧排列，板面保留大片失色。","detail":"以 1,420 颗星为复建口径。星点和 1,198 条候选连线由摹本推算。","see":[20,28]},{"id":28,"title":"图版 · 四尊力士","section":"分件图","lens":null,"width":4240,"height":2187,"previewWidth":4240,"full":"assets/28.avif","preview":"assets/28.avif","thumb":"assets/28.webp","story":"按馆方展板顺序并置四尊力士。依次比较冠饰、托举的手臂、腰间兽面与垂带，四尊均单独造形。","detail":"此处只改变展示位置与朝向。四隅原位见正仰图。","see":[1,23]},{"id":29,"title":"图版 · 六层分解","section":"分件图","lens":null,"width":4096,"height":10089,"previewWidth":4096,"full":"assets/29.avif","preview":"assets/29.avif","thumb":"assets/29.webp","story":"自下而上依次为平廊、爬廊、抱厦与方亭、丹绿云枋、方井、盖井。二层上下方伸出的竖材为两段吊铁。","detail":"各层只作竖向平移。层间距离为展示留空，原装高度见纵剖。","see":[30,1]},{"id":30,"title":"图版 · 纵剖","section":"分件图","lens":null,"width":4096,"height":2785,"previewWidth":4096,"full":"assets/30.avif","preview":"assets/30.avif","thumb":"assets/30.webp","story":"沿井心正交剖视。由底层平廊向上，可看清二层云枋如何起伏，内圈逐渐收拢，最后过渡到方井与顶板。","detail":"以相机近裁面隐藏前半边。截面没有填色或补面，完整构件仍保留。","see":[29,2]}]</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), works=JSON.parse($('manifest').textContent);
+const page=$('page'),stage=$('stage'),strip=$('strip'),catalog=$('catalog'),toc=$('directory'),study=$('study');
+const byNumber=new Map(works.map((w,i)=>[w.id,i]));
+const pad=n=>String(n).padStart(2,'0');
+const mode=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth';
+const minmax=(x,lo,hi)=>Math.max(lo,Math.min(x,hi));
+const isWide=()=>page.classList.contains('wide');
+const box=()=>[stage.clientWidth,stage.clientHeight];
+const screenUnit=()=>1/Math.max(1,window.devicePixelRatio||1);
+const svg=key=>'<svg aria-hidden="true"><use href="#i-'+key+'"/></svg>';
+let id=0,current,pic=$('work'),camera={s:1,x:0,y:0},requested=0,quality=0,generation=0;
+let filter='全部',ready=false;
+function fitScale(){
+  const [w,h]=box(),gap=(isWide()?0:Math.min(10,h*.015));
+  return Math.min(Math.max(10,w-2*gap)/current.width,Math.max(10,h-2*gap)/current.height);
+}
+function maxScale(){return Math.max(fitScale()*2.5,4*screenUnit())}
+function zero(){return camera.s<fitScale()*1.006}
+function transform(){
+  const [w,h]=box(),z=camera.s,px=window.devicePixelRatio||1;
+  const W=current.width*z,H=current.height*z;
+  camera.x=minmax(camera.x,-Math.max(0,(W-w)/2),Math.max(0,(W-w)/2));
+  camera.y=minmax(camera.y,-Math.max(0,(H-h)/2),Math.max(0,(H-h)/2));
+  const x=Math.round(((w-W)/2+camera.x)*px)/px, y=Math.round(((h-H)/2+camera.y)*px)/px;
+  if(pic){
+    pic.style.width=current.width+'px';pic.style.height=current.height+'px';
+    pic.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+z+')';
+  }
+  if(!$('cutlines').hidden && pic){
+    const g=$('cutlines').style;
+    g.width=pic.style.width;g.height=pic.style.height;g.transform=pic.style.transform;
+  }
+  stage.classList.toggle('on',!zero());
+  stage.parentElement.classList.toggle('covered',(w-W)<105);
+  stage.parentElement.classList.toggle('full',!zero());
+  $('minus').disabled=zero();$('plus').disabled=z>maxScale()*.995;
+  $('actual').textContent=Math.round(z/screenUnit()*100)+'%';
+  if(requested<2 && (z/screenUnit()*current.width>current.previewWidth*1.06 || !zero()&&z/screenUnit()>=.97))fetchImage(2);
+}
+function fit(){
+  if(!current)return;
+  camera={x:0,y:0,s:fitScale()};transform()
+}
+function zoomTo(target,pt){
+  const [w,h]=box(),[x,y]=pt||[w/2,h/2];
+  const z=minmax(target,fitScale(),maxScale()),k=z/camera.s;
+  camera={s:z,x:camera.x*k+(1-k)*(x-w/2),y:camera.y*k+(1-k)*(y-h/2)};
+  transform()
+}
+function actual(pt){zoomTo(Math.max(fitScale(),screenUnit()),pt)}
+function fetchImage(tier){
+  const token=generation,im=new Image(),source=tier===2?current.full:current.preview;
+  requested=Math.max(requested,tier);
+  if(tier===2)$('hint').textContent='正在载入图版…';
+  im.alt=current.title+' · 三维复建渲染';
+  im.draggable=false;im.decoding='async';
+  im.onload=async()=>{
+    try{await im.decode()}catch(e){}
+    if(token!==generation||quality>=tier)return;
+    const first=quality===0;
+    im.id='work';
+    if(first)im.className='change';
+    pic.replaceWith(im);pic=im;
+    quality=tier;
+    if(tier===requested)$('hint').textContent='';
+    transform();
+  };
+  im.onerror=()=>{
+    if(token!==generation||quality>=tier)return;
+    if(tier===1&&requested<2)fetchImage(2);
+    if(tier===2)$('hint').textContent='无法读取图片，请用支持 AVIF 的浏览器打开完整图录';
+  };
+  im.src=source;
+}
+function mark(){
+  const children=Array.from(strip.children);
+  for(let child of children)child.setAttribute('aria-current',String(Number(child.dataset.go)===id));
+  const active=children[byNumber.get(id)];
+  if(active && strip.clientWidth){
+    const left=active.offsetLeft-strip.firstElementChild.offsetLeft-(strip.clientWidth-active.offsetWidth)/2;
+    strip.scrollTo({left:Math.max(0,left),behavior:ready?mode():'instant'});
+    requestAnimationFrame(arrows);
+  }
+}
+function arrows(){
+  $('back').disabled=strip.scrollLeft<4;
+  $('more').disabled=strip.scrollLeft+strip.clientWidth>=strip.scrollWidth-4;
+}
+function showSection(on){
+  const overlay=$('cutlines'),toggle=$('trace');
+  on=Boolean(on && id===30);
+  if(on&&!overlay.hasAttribute('src')){
+    overlay.onerror=()=>{showSection(false);if(id===30)$('hint').textContent='无法读取剖面线，请检查 audit 目录'};
+    overlay.src=overlay.dataset.file;
+  }
+  overlay.hidden=!on;stage.classList.toggle('traced',on);
+  toggle.setAttribute('aria-pressed',String(on));
+  toggle.textContent=on?'隐藏剖面线':'叠加剖面线';
+  if(on)transform();
+}
+$('trace').onclick=()=>showSection($('cutlines').hidden);
+function change(n,doHash=true){
+  if(toc.open)toc.close();if(study.open)study.close();
+  if(!byNumber.has(n))n=works[0].id;
+  if(n===id){fit();return}
+  current=works[byNumber.get(n)];id=n;generation++;quality=requested=0;
+  if(doHash && location.hash!=='#'+pad(n)){
+    try{history.replaceState(null,'','#'+pad(n))}catch(e){location.hash=pad(n)}
+  }
+  const q=current;
+  document.title=pad(id)+' · '+q.title+' | 天宫藻井';
+  $('num').textContent=pad(id);$('chapter').textContent=q.section;$('title').textContent=q.title;
+  $('desc').textContent=q.story;$('extra').textContent=q.detail;
+  $('dimensions').textContent=q.width+' × '+q.height+' px';
+  $('optics').textContent=q.lens?Number(q.lens.toFixed(1))+' mm　透视':'正交';
+  $('original').href=q.full;
+  const matched=[1,2,3,6,23].includes(id);
+  $('compareLink').href='compare.html#'+(matched&&id!==1?id:'film');
+  $('compareLink').title=matched&&id!==1?'对照此角度的实物照':'浏览实物照与影片对照';
+  $('analysis').hidden=id!==30;$('mapmenu').hidden=id!==27;showSection(false);
+  $('links').replaceChildren(...q.see.map(v=>{
+    const entry=works[byNumber.get(v)],a=document.createElement('button');a.dataset.go=v;
+    a.innerHTML='<span>'+pad(v)+'</span>'+entry.title+svg('arrow');return a
+  }));
+  if(ready)$('plate').parentElement.scrollTop=0;
+  pic.classList.remove('change');pic.style.opacity='0';
+  $('hint').textContent='';
+  fetchImage(2);fit();mark();
+  ready=true;
+}
+function buildStrip(){
+  for(const item of works){
+    const b=document.createElement('button');
+    b.title=pad(item.id)+'　'+item.title;b.setAttribute('aria-label',b.title);
+    b.dataset.go=item.id;
+    b.innerHTML='<img src="'+item.thumb+'" alt="" draggable="false"><span class="n">'+pad(item.id)+'</span>';
+    strip.append(b)
+  }
+}
+function showCatalog(label='全部'){
+  if(!toc.open)toc.showModal();
+  filter=label;
+  for(const b of $('filters').children)b.setAttribute('aria-pressed',String(b.textContent===filter));
+  catalog.replaceChildren();
+  for(const item of works){
+    if(filter!=='全部'&&item.section!==filter)continue;
+    let b=document.createElement('button');b.dataset.go=item.id;
+    b.setAttribute('aria-current',String(item.id===id));
+    b.innerHTML='<picture><img loading="lazy" src="'+item.thumb+'" alt="" draggable="false"></picture><span class="l"><b>'+pad(item.id)+'</b>'+item.title+'</span>';
+    catalog.append(b)
+  }
+  catalog.scrollTop=0;
+  const chosen=catalog.querySelector('[aria-current="true"]');
+  if(chosen)requestAnimationFrame(()=>chosen.scrollIntoView({block:'nearest'}));
+}
+function initialize(){
+  for(const tag of ['全部',...new Set(works.map(item=>item.section))]){
+    let b=document.createElement('button');b.textContent=tag;b.onclick=()=>showCatalog(tag);$('filters').append(b)
+  }
+  buildStrip();
+  change(hashId(),false);
+  const ro=new ResizeObserver(()=>{fit();arrows()});
+  ro.observe(stage);
+  strip.addEventListener('scroll',arrows,{passive:true});
+  strip.addEventListener('wheel',ev=>{
+    if(Math.abs(ev.deltaY)>Math.abs(ev.deltaX)){
+      ev.preventDefault();strip.scrollLeft+=ev.deltaY*(ev.deltaMode?20:1)
+    }
+  },{passive:false});
+}
+function hashId(){const n=parseInt(location.hash.slice(1),10);return byNumber.has(n)?n:works[0].id}
+function expand(value){
+  page.classList.toggle('wide',value);$('wide').setAttribute('aria-pressed',String(value));
+  $('wide').setAttribute('aria-label',value?'退出沉浸查看':'沉浸查看');
+  document.body.style.overflow=value?'hidden':'';
+  window.scrollTo(0,0);
+  fit();if(!value)mark();
+}
+function step(direction){change(works[(byNumber.get(id)+direction+works.length)%works.length].id)}
+document.addEventListener('click',ev=>{
+  const el=ev.target.closest('a,button');
+  if(!el)return;
+  if(el.hasAttribute('data-step'))step(Number(el.dataset.step));
+  if(el.hasAttribute('data-go'))change(Number(el.dataset.go));
+  if(el.hasAttribute('data-close'))el.closest('dialog').close()
+});
+window.addEventListener('hashchange',()=>{if(hashId()!==id)change(hashId(),false)});
+$('brand').onclick=e=>{e.preventDefault();change(1)};
+$('toc').onclick=()=>showCatalog();
+$('basis').onclick=()=>{study.showModal();study.querySelector('.reading').scrollTop=0};
+$('back').onclick=()=>strip.scrollBy({left:-strip.clientWidth*.82,behavior:mode()});
+$('more').onclick=()=>strip.scrollBy({left:strip.clientWidth*.82,behavior:mode()});
+$('minus').onclick=()=>zoomTo(camera.s/1.55);
+$('actual').onclick=()=>Math.abs(camera.s-screenUnit())<.001?fit():actual();
+$('plus').onclick=()=>zoomTo(camera.s*1.55);
+$('fit').onclick=fit;$('wide').onclick=()=>expand(!isWide());$('leave').onclick=()=>expand(false);
+for(const box of [toc,study])box.addEventListener('click',ev=>{
+  if(ev.target===box){
+    let r=box.getBoundingClientRect();
+    if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)box.close()
+  }
+});
+document.addEventListener('keydown',evt=>{
+  if(evt.metaKey||evt.ctrlKey||evt.altKey||toc.open||study.open)return;
+  switch(evt.key){
+    case 'Escape':if(isWide())expand(false);else fit();break;
+    case 'ArrowRight':step(1);break;
+    case 'ArrowLeft':step(-1);break;
+    case 'Home':change(1);break;
+    case 'End':change(works[works.length-1].id);break;
+    case '-':case '_':zoomTo(camera.s/1.4);break;
+    case '+':case '=':zoomTo(camera.s*1.4);break;
+    case '0':fit();break;
+    case '1':actual();break;
+    case 's':case 'S':if(id!==30)return;showSection($('cutlines').hidden);break;
+    case 'f':case 'F':expand(!isWide());break;
+    default:return;
+  }
+  evt.preventDefault()
+});
+function point(e){
+  const r=stage.getBoundingClientRect();
+  return [e.clientX-r.left,e.clientY-r.top]
+}
+const pointers=new Map();
+let gesture=null,lastTouch=0,lastPos=[0,0];
+function distance(a,b){return Math.hypot(a[0]-b[0],a[1]-b[1])}
+function pinch(){
+  const [a,b]=Array.from(pointers.values());
+  if(!b)return;
+  return {center:[(a[0]+b[0])/2,(a[1]+b[1])/2],distance:Math.max(5,distance(a,b))}
+}
+stage.addEventListener('wheel',e=>{
+  e.preventDefault();
+  let dy=e.deltaY*(e.deltaMode?25:1);
+  zoomTo(camera.s*Math.exp(minmax(-dy*.00225,-.79,.79)),point(e))
+},{passive:false});
+stage.addEventListener('pointerdown',e=>{
+  if(e.button!==0||!e.isPrimary&&pointers.size>=2)return;
+  stage.setPointerCapture(e.pointerId);
+  const p=point(e);pointers.set(e.pointerId,p);
+  gesture={p,cam:{...camera},pinch:pinch(),moved:false,once:pointers.size>1};
+  if(!zero())stage.classList.add('drag')
+});
+stage.addEventListener('pointermove',e=>{
+  if(!gesture||!pointers.has(e.pointerId))return;
+  const p=point(e);pointers.set(e.pointerId,p);
+  const g=gesture;
+  if(pointers.size>1 && g.pinch){
+    const prev=g.pinch,now=pinch();
+    camera={...g.cam};
+    zoomTo(g.cam.s*now.distance/prev.distance,prev.center);
+    camera.x+=now.center[0]-prev.center[0];camera.y+=now.center[1]-prev.center[1];
+    transform();return
+  }
+  if(distance(p,g.p)>5)gesture.moved=true;
+  if(!zero()&&gesture.moved){
+    camera.x=g.cam.x+p[0]-g.p[0];camera.y=g.cam.y+p[1]-g.p[1];transform()
+  }
+});
+function finish(e){
+  let g=gesture,p=point(e);
+  if(!pointers.has(e.pointerId))return;
+  pointers.delete(e.pointerId);
+  if(pointers.size>0){gesture={p:[...pointers.values()][0],cam:{...camera},pinch:null,moved:true,once:true};return}
+  stage.classList.remove('drag');gesture=null;
+  if(e.type!=='pointerup'||!g||g.once)return;
+  if(g.moved&&zero()&&e.pointerType!=='mouse'){
+    const dx=p[0]-g.p[0],dy=p[1]-g.p[1];
+    if(Math.abs(dx)>60&&Math.abs(dx)>1.6*Math.abs(dy))step(dx<0?1:-1);
+    else if(!isWide()&&Math.abs(dy)>45)window.scrollBy({top:-dy*1.2,behavior:mode()});
+    return
+  }
+  if(!g.moved){
+    let now=performance.now();
+    if(e.pointerType==='mouse' && zero()){
+      zoomTo(Math.min(maxScale(),Math.max(fitScale()*2.28,screenUnit())),p);
+      lastTouch=-now;lastPos=p;return
+    }
+    if(e.pointerType==='mouse' && lastTouch<0 && now+lastTouch<345 && distance(lastPos,p)<27){
+      lastTouch=0;return
+    }
+    if(lastTouch>0 && now-lastTouch<345 && distance(lastPos,p)<27){
+      if(zero())zoomTo(Math.min(maxScale(),Math.max(fitScale()*2.28,screenUnit())),p);
+      else fit();
+      lastTouch=0
+    }else{lastTouch=now;lastPos=p}
+  }
+}
+stage.addEventListener('pointerup',finish);stage.addEventListener('pointercancel',finish);stage.addEventListener('lostpointercapture',finish);
+initialize();
+
+
+</script>
+</body></html>

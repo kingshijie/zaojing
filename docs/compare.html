@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>实物照片与复建对照 · 天宫藻井</title>
+<meta name="description" content="沿着六层云枋看 68 座楼阁，放大星图中的 1,420 颗星。浏览隆福寺天宫藻井的数字复建、实物对照与建模依据。"><meta property="og:type" content="website"><meta property="og:title" content="实物照片与复建对照 · 天宫藻井"><meta property="og:description" content="沿着六层云枋看 68 座楼阁，放大星图中的 1,420 颗星。浏览隆福寺天宫藻井的数字复建、实物对照与建模依据。"><meta property="og:url" content="https://kingshijie.github.io/zaojing/compare.html"><meta property="og:image" content="https://kingshijie.github.io/zaojing/assets/film.jpg"><meta property="og:image:alt" content="仰望隆福寺天宫藻井，数字复建画面"><style>
+:root{--bg:#111310;--line:#383a32;--paper:#ede6d6;--muted:#ada99b;--gold:#d7b177;--serif:"Songti SC",STSong,SimSun,serif;color:var(--paper);background:var(--bg);font:15px/1.7 "PingFang SC",sans-serif}
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}a,button{font:inherit;color:inherit;text-decoration:none}a{color:var(--gold)}button{border:0;background:transparent;padding:6px 0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+a:hover,button:hover,button[aria-pressed=true]{color:var(--gold)}button[aria-pressed=true]{box-shadow:inset 0 -2px var(--gold)}
+body{min-height:100vh;max-width:2350px;margin:auto}
+header{display:flex;align-items:center;gap:2vw;border-bottom:1px solid var(--line);padding:18px 3vw;background:#141612}
+h1{font:600 27px var(--serif);letter-spacing:.08em}header b{margin-left:auto;font-weight:400;color:var(--muted);font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,26vw,500px);min-height:calc(100svh - 75px)}
+article{padding:24px 2.5vw 18px;display:flex;flex-direction:column;gap:17px;background:#090a08;min-width:0}
+aside{padding:39px 2.5vw;border-left:1px solid var(--line);align-self:stretch}
+nav,.actions{display:flex;align-items:center;gap:clamp(17px,2.1vw,39px);flex-wrap:wrap}
+nav span{font:1.08em var(--serif);margin-right:.48em;color:var(--gold)}
+h2{font:600 clamp(24px,1.95vw,35px)/1.6 var(--serif);margin:13px 0}
+p{margin:10px 0 18px;line-height:1.93}aside h3{margin:34px 0 11px;color:var(--gold);font-weight:500;font-size:15px}aside p{color:#d8d1c2}
+.kicker{font-size:13px;letter-spacing:.08em;color:var(--gold)}
+#plate{width:100%;height:calc(100svh - 288px);min-height:405px;display:grid;place-items:center;background:#090a08;container-type:size;position:relative}
+#view{--v:50%;position:relative;width:100%;height:100%;overflow:hidden;user-select:none;isolation:isolate}
+#view figure{height:100%;width:100%;position:absolute;left:0;top:0;overflow:hidden}
+img{display:block;width:100%;height:auto;position:absolute;top:0;left:0;pointer-events:none}
+#wide-panel[hidden],img.trace{display:none}#view.overlay img.trace{display:block}#wide-panel{border-block:1px solid var(--line);margin:6px 0 20px;padding:12px 0}#wide-panel p{font-size:13px;margin:6px 0;color:#c8c5bc}#wide-panel b{color:#ffe15a}#wide-panel em{font-style:normal;color:#27efe9}#wide-panel button{font-weight:bold;font-size:15px}#front{clip-path:inset(0 calc(100% - var(--v)) 0 0);background:#090a08}
+#view i{position:absolute;left:var(--v);top:0;height:100%;width:1px;background:#fff9d7;box-shadow:0 0 5px #0008;pointer-events:none}
+#view i:after{position:absolute;top:50%;left:0;content:"‹  ›";transform:translate(-50%,-50%);background:#17181ad9;border-radius:50%;border:1px solid #d7b177aa;width:36px;height:36px;font:23px/32px Georgia,serif;text-align:center}
+#plate:not(.pair) #view{touch-action:pan-y;cursor:ew-resize}
+#plate.pair #view{display:flex;gap:12px}
+#plate.pair #view figure{position:relative;height:100%;width:calc(50% - 6px);clip-path:none;opacity:1}
+#plate.pair #back{order:2}#plate.pair i,#plate.blend i{display:none}
+#plate.blend #front{clip-path:none;opacity:var(--opacity)}
+.controls{display:flex;align-items:center;gap:19px;line-height:1.6}input{flex-grow:1;accent-color:var(--gold);min-width:47px}output{min-width:3em;font-variant-numeric:tabular-nums;color:var(--gold);text-align:right}
+#switch{display:flex;gap:20px;padding:5px 0 13px;border-bottom:1px solid var(--line)}
+#story{min-height:4em}hr{border:none;border-top:1px solid var(--line);margin:25px 0 18px}
+.light{font-size:13px;color:var(--muted);margin:12px 0;line-height:1.8}.actions a{font-size:14px}
+.tag{color:var(--gold);font-size:13px}.foot{color:var(--muted);font-size:13px;margin-top:auto}
+@media(max-width:820px){
+body{font-size:14px}main{display:block}header{padding:15px 18px}h1{font-size:22px}header b{display:none}header a{margin-left:auto}
+article,aside{padding:15px 16px;border-left:0}article{gap:10px}#plate{height:clamp(310px,57svh,650px);min-height:0}nav{gap:4px 18px}nav button{font-size:13px}.controls{gap:11px}#story{min-height:0}
+h2{font-size:23px}aside h3{margin:18px 0 8px}.foot{font-size:12px}.actions{gap:15px}.kicker{font-size:12px}#switch{padding-bottom:8px}}
+#plate figure:after{pointer-events:none;font-size:12px;line-height:1;padding:8px 11px;background:#0b0b09ce;color:#ffedcf;position:absolute;bottom:8px;z-index:3;letter-spacing:.06em;border:1px solid #99826366;border-radius:3px}
+#plate:not(.blend) #front:after{content:"实物照片";left:9px}
+#plate:not(.blend) #back:after{content:"复建渲染";right:9px}
+#wide-panel button{min-height:40px}
+#plate:not(.pair) #view{--lo:0%;--hi:100%}
+#plate #view.allref i,#plate #view.allmodel i{display:none}
+header a{white-space:nowrap}
+@media(max-width:820px){
+main{display:flex;flex-direction:column}
+#switch{margin:0;order:1;gap:22px;justify-content:center;padding:4px 0 7px}
+#plate{order:2;height:clamp(208px,57svh,630px)}
+.controls{order:3}.foot{order:4}
+#switch button,.controls button{min-height:34px}
+.controls{gap:9px;flex-wrap:nowrap}.controls button{white-space:nowrap}.controls input{width:30%;min-width:38px}
+#plate.pair{height:clamp(185px,34svh,410px)}
+#plate figure:after{font-size:10px;padding:5px 7px;bottom:4px}
+h1{font-size:clamp(16px,4.9vw,22px)}header a{font-size:13px}
+}
+@media(max-width:410px){article,aside{padding-inline:12px}header{padding-inline:12px}#switch{gap:17px}nav{gap:0 12px}.controls{font-size:13px}#plate.pair{height:clamp(178px,31svh,295px)}}
+#view[data-frame="film"] #photo{object-fit:cover;height:100%}
+#plate:not(.blend) #view[data-frame="film"] #back:after{display:none}
+#plate.isWaiting #front,#plate.isWaiting i{visibility:hidden}
+#plate.isWaiting #view{cursor:default}
+#plate.isWaiting.pair #back{width:100%;display:flex;justify-content:center}
+#plate.isWaiting.pair #model{width:calc(50% - 6px);left:auto;position:relative}
+#status:not([hidden]){border-left:2px solid var(--gold);font-size:13px;color:#e9ddc6;background:#1f211b;padding:8px 13px;line-height:1.8;order:3}
+#status button,#direct button{padding:0;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+#status a{white-space:nowrap}#direct{margin:8px 0}
+#status [hidden],[hidden]{display:none!important}
+#view[data-frame="own"] #photo{height:100%;object-fit:contain;background:#080908}
+#plate:not(.blend) #view[data-frame="own"] #front:after{content:"本地照片"}
+nav{gap:4px clamp(12px,1.3vw,23px)}
+@media(max-width:820px){nav{gap:1px 13px}#plate:has([data-frame="film"]){height:clamp(176px,52vw,430px)}#plate.pair:has([data-frame="film"]){height:clamp(86px,26vw,220px)}}
+</style></head>
+<body>
+<header><h1>天宫藻井　实物对照</h1><b>隆福寺万善正觉殿明间</b><a href="index.html" id="returnLink">返回图录 ↗</a></header>
+<main><article>
+<nav id="nav" aria-label="角度"></nav>
+<div id="plate"><div id="view">
+<figure id="back"><img alt="Cycles 三维复建" id="model"><img class="trace" alt=""></figure>
+<figure id="front"><img alt="展厅实物参考照" id="photo" referrerpolicy="no-referrer"><img class="trace" alt=""></figure><i></i></div></div>
+<div id="status" role="status" hidden><span id="reason"></span>　<a id="originPage" href="#" target="_blank" rel="noopener noreferrer">打开出处 ↗</a>　<button id="choosePhoto">选择本地照片</button>　<button id="backToFilm">看影片对照</button></div>
+<div class="controls">
+ <button id="ref" title="全幅照片">实物照片</button><input id="slider" type="range" min="0" max="1000" step="1" value="500" aria-label="实物照片所占比例">
+ <button id="sim" title="全幅渲染">复建渲染</button><output id="ratio" for="slider">50%</output>
+</div>
+<div class="foot" id="tip">拖动图中的分界线，或使用下方滑杆。按左右键切换角度。</div>
+</article>
+<aside>
+<div id="switch" aria-label="对照方式"><button data-mode="wipe">划动对照</button><button data-mode="blend">半透叠合</button><button data-mode="pair">并排</button></div>
+<div id="meta" style="margin-top:32px" class="kicker"></div>
+<h2 id="title"></h2>
+<p id="story"></p>
+<h3>观察位置</h3><p id="diff"></p>
+<div id="wide-panel" hidden><button id="trace" aria-pressed="false">显示测点和轮廓</button><p><b>黄圈</b> 为照片定位点，<b>黄点</b> 为照片上的卷云边界。<em>青色十字与线</em> 为模型投影。</p></div>
+<div class="actions"><a id="photoLink" target="_blank" rel="noopener">单看照片 ↗</a><a id="png" target="_blank" rel="noopener">单看渲染 ↗</a></div>
+<hr>
+<p class="light"><span id="author">实物摄影</span>　<a id="source" target="_blank" rel="noopener noreferrer"></a><span id="license"> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。原图题为 Temple of Agriculture，网页按 16∶9 居中显示。</span><span id="external" hidden>。照片自原站加载，权利归原作者及相应权利人。</span></p>
+<div id="direct" class="light" hidden><input type="file" accept="image/jpeg,image/webp,image/avif,image/png" id="local" hidden><button id="loadLocal">选取本地对照照片</button>　<button id="restore" hidden>恢复原图</button><p id="localInfo">所选照片只在当前浏览器中显示，不会上传。</p></div>
+<p class="light">照片与渲染保留各自的曝光与白平衡，未作局部形变校正。主图视角用于建模或调光。「广角复核」在模型定稿后拍摄虚拟机位，只有 1,024 × 680 px，供检验投影。</p>
+<div class="actions"><a target="_blank" rel="noopener" href="audit/wide-projection.svg">广角误差图 ↗</a><a href="notes.html#evidence">复建依据</a><a href="https://github.com/kingshijie/zaojing" target="_blank" rel="noopener">GitHub ↗</a></div>
+</aside></main>
+<script>
+const items=[{"id":"film","photo":"assets/54791783854.jpg","render":"assets/film.jpg","preview":"assets/film.jpg","title":"影片正仰","story":"左边是展厅里拍到的藻井，右边是 4K 成片的一帧。先看井心的星图，再沿着雕云向外，找到夹在两道云枋之间的小楼。","diff":"两幅图的机位和镜头不同。实物的方井略有倾斜，檐下更暗。可切到并排观察补木和残彩。此处只作目视对照，测点与误差见「广角复核」。","x":0,"y":0,"code":"4K","w":3840,"h":2160,"source":"https://commons.wikimedia.org/wiki/File:Temple_of_Agriculture_-_54791783854.jpg","origin":"Xiquinho Silva（xiquinhosilva）"},{"id":1,"photo":"https://t1.huanqiucdn.cn/images/article/20260330/d590b6445cb03bb0799a81198d62def9.jpg","preview":"assets/01.avif","render":"assets/01.avif","title":"正仰","story":"对照外框长宽、蓝白云托与几道圆形云枋。照片按井心平移，保留横向画幅。照片上端与下端各有一小段未拍入。","diff":"首层卷云两侧转折与照片较接近。三四层附近的金线与云纹向外偏，天花下部和明镜中心的明暗也有差异。","x":0.455,"y":0.812,"code":"visit08","w":4096,"h":4096,"source":"https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8","origin":"北京旅游网《相约博物馆（六十五）》"},{"id":2,"photo":"https://t1.huanqiucdn.cn/images/article/20260330/564fb8690d7c96be3bc52611d7018047.jpg","preview":"assets/02.avif","render":"assets/02.avif","title":"前侧斜仰","story":"对照上方的黄木歇山阁、底部一圈如意斗栱、后方画板间的青绿阳马。","diff":"近侧斗栱偏亮，远侧首层偏暗。第三层内壁在渲染中可见，照片对应位置接近纯黑。","x":0,"y":0,"code":"visit01","w":4096,"h":3474,"source":"https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8","origin":"北京旅游网《相约博物馆（六十五）》"},{"id":3,"photo":"https://t1.huanqiucdn.cn/images/article/20260330/89188583700fd71dce72db6a3b246070.jpg","preview":"assets/03.avif","render":"assets/03.avif","title":"反向斜仰","story":"由方井向外看，檐角之间能看到浅色补木和灰白地仗。","diff":"照片远侧的金黄色较亮，渲染中檐下反光、内壁色温和补木边界有差别。","x":0,"y":0,"code":"visit02","w":4096,"h":3074,"source":"https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8","origin":"北京旅游网《相约博物馆（六十五）》"},{"id":6,"photo":"https://n.sinaimg.cn/sinakd20120/215/w2048h1367/20201201/ddbc-ketnnaq1030608.jpg","preview":"assets/06.avif","render":"assets/06.avif","title":"两重楼阁","story":"对照下排三阁与两侧圆亭的位置、檐口层数，以及上行爬廊和楼阁之间的空隙。","diff":"二层中央的卷云偏大，首层右侧圆亭的青绿残彩偏少。两张图的取景高度与俯仰有差异。","x":0,"y":0,"code":"im1_10","w":4096,"h":2733,"source":"https://k.sina.cn/article_3960624673_pec12562102700v03s.html","origin":"新浪图片《隆福寺藻井》"},{"id":23,"photo":"https://t1.huanqiucdn.cn/images/article/20260330/86455b1e751352e7f122e823f1d23250.jpg","preview":"assets/23.avif","render":"assets/23.avif","title":"朱甲力士","story":"比对脸部转角、上举的手腕、分片腹甲与斜托。","diff":"面容细节、衣甲边缘、彩画卷草和微小残损保留推定。","x":0,"y":0,"code":"visit05","w":4096,"h":5461,"source":"https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8","origin":"北京旅游网《相约博物馆（六十五）》"},{"id":"wide","photo":"https://t1.huanqiucdn.cn/images/article/20260330/f515b053a19bb34de4d891c9a47d7345.jpg","preview":"assets/wide.avif","render":"assets/wide.avif","title":"广角复核","code":"visit10","story":"另取等效 15 mm 展厅照片，以 29 个天花装饰中心定位相机，保持工程原有几何与灯光。这里只比较照片上半部。开关轮廓可查看测点。","diff":"卷云内外缘的绝对差中位数为 4.09、5.45 px，左上部分较大。近侧楼阁的旧漆分布、里层亮度和斗栱间的阴影仍有差异。厅柱与馆舍未建模。","x":0,"y":0,"w":1024,"h":680,"source":"https://mp.visitbeijing.com.cn/a1/4Qxcpwe0Hy8","origin":"北京旅游网《相约博物馆（六十五）》"}];
+const $=x=>document.getElementById(x),plate=$('plate'),view=$('view'),slider=$('slider');
+let mode='wipe',id=-1,active=null;
+let objectURL=null, sequence=0, waiting=false;
+function clearLocal(){
+ if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null}
+ $('restore').hidden=true;
+ $('localInfo').textContent='所选照片只在当前浏览器中显示，不会上传。';
+}
+function state(message=''){
+ waiting=!!message;
+ $('reason').textContent=message;
+ $('status').hidden=!waiting;
+ $('choosePhoto').hidden=$('backToFilm').hidden=active.id==='film';
+ plate.classList.toggle('isWaiting',waiting);
+ slider.disabled=waiting||mode==='pair';
+ $('ref').disabled=$('sim').disabled=waiting;
+ $('trace').disabled=waiting||!!objectURL;
+}
+function loadPhoto(q){
+ const im=$('photo'), n=++sequence;
+ view.dataset.frame=objectURL?'own':String(q.id);
+ im.onload=()=>{if(n===sequence)state()};
+ im.onerror=()=>{if(n===sequence)state(objectURL?'无法读取所选图片。':q.id==='film'?'未能读取实物照片，请核对图录文件。':'原站照片暂时无法加载，当前只显示渲染图。')};
+ state(q.id==='film'?'正在读取实物照片…':objectURL?'正在读取本地照片…':'正在从原站读取照片…');
+ im.src=objectURL||q.photo;
+}
+$('choosePhoto').onclick=$('loadLocal').onclick=()=>$('local').click();
+$('backToFilm').onclick=()=>show(0);
+$('restore').onclick=()=>show(id);
+$('local').onchange=e=>{
+ const f=e.target.files[0]; if(!f||active.id==='film')return;
+ e.target.value='';
+ clearLocal();objectURL=URL.createObjectURL(f);setOverlay(false);
+ $('restore').hidden=false;$('localInfo').textContent='当前使用本地照片。测点仅适用于原图，切换角度即清除本地选择。';
+ $('photo').style.left=$('photo').style.top='0';
+ $('photo').alt='本地对照照片';
+ loadPhoto(active)
+};
+function size(){
+ if(!active)return;
+ let w=plate.clientWidth,h=plate.clientHeight,t=active.w/active.h;
+ if(mode==='pair')w=(w-12)/2;
+ let x=Math.min(w,h*t),y=x/t;
+ view.style.width=(mode==='pair'?x*2+12:x)+'px';view.style.height=y+'px'
+}
+function show(n){
+ id=(n+items.length)%items.length;active=items[id];const q=active;
+ clearLocal();
+ const wide=q.id==='wide';$('wide-panel').hidden=!wide;
+ if(wide)for(const t of document.querySelectorAll('img.trace'))t.src='wide-trace.svg';
+ $('png').textContent=wide?'校核试渲 ↗':'单看渲染 ↗';setOverlay(false);
+ $('returnLink').href=wide?'index.html':q.id==='film'?'index.html#01':'index.html#'+String(q.id).padStart(2,'0');
+ $('model').alt=q.title+' · 复建渲染';$('photo').alt=q.title+' · 实物照片';
+ $('model').src=q.preview;
+ const film=q.id==='film';
+ $('license').hidden=!film;$('external').hidden=film;$('direct').hidden=film;
+ $('author').textContent=film?'实物摄影':'照片出处';
+ $('originPage').href=q.source;
+ loadPhoto(q);
+ $('photo').style.left=q.x+'%';$('photo').style.top=q.y+'%';
+ $('photoLink').href=q.photo;$('png').href=q.render;$('source').href=q.source;$('source').textContent=q.origin;
+ $('meta').textContent=(q.id==='film'?'成片  /  正仰':wide?'校核  /  等效 15 mm':'图版 '+String(q.id).padStart(2,'0'))+'   /   '+q.code;
+ $('title').textContent=q.title;$('story').textContent=q.story;$('diff').textContent=q.diff;
+ Array.from($('nav').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(id===k)));
+ if(!location.hash.endsWith('#'+q.id))try{history.replaceState(null,'','#'+q.id)}catch(e){}
+ slider.value=500;position();size()
+}
+function setOverlay(enabled){
+ view.classList.toggle('overlay',enabled);
+ $('trace').setAttribute('aria-pressed',String(enabled));
+ $('trace').textContent=enabled?'隐藏测点和轮廓':'显示测点和轮廓'
+}
+$('trace').onclick=()=>{if(active.id==='wide')setOverlay(!view.classList.contains('overlay'))};
+function position(){
+ const v=Number(slider.value)/10;
+ view.classList.toggle('allref',v===100);
+ view.classList.toggle('allmodel',v===0);
+ view.style.setProperty('--v',v+'%');view.style.setProperty('--opacity',v/100);
+ $('ratio').textContent=mode==='pair'?'并排':Math.round(v)+'%';
+}
+function pick(m){
+ mode=m;plate.className=m;plate.classList.toggle('isWaiting',waiting);
+ for(const b of $('switch').children)b.setAttribute('aria-pressed',String(b.dataset.mode===m));
+ slider.disabled=waiting||m==='pair';
+ $('tip').textContent=({pair:'左为实物照片，右为渲染图。按左右键切换角度。',blend:'滑杆控制实物照片的透明度。按左右键切换角度。',wipe:'拖动图中的分界线，或使用下方滑杆。按左右键切换角度。'})[m]
+ position();size()
+}
+items.forEach((q,i)=>{const b=document.createElement('button');b.innerHTML='<span>'+(q.id==='film'?'映':q.id==='wide'?'验':String(q.id).padStart(2,'0'))+'</span>'+q.title;b.onclick=()=>show(i);$('nav').append(b)});
+for(const b of $('switch').children)b.onclick=()=>pick(b.dataset.mode);
+slider.oninput=position;
+$('ref').onclick=()=>{if(mode==='pair')pick('wipe');slider.value=1000;position()};
+$('sim').onclick=()=>{if(mode==='pair')pick('wipe');slider.value=0;position()};
+new ResizeObserver(size).observe(plate);
+function point(e){if(waiting)return;
+ const rect=view.getBoundingClientRect();
+ slider.value=Math.max(0,Math.min(1000,Math.round(1000*(e.clientX-rect.left)/rect.width)));position()
+}
+view.onpointerdown=e=>{if(mode!=='pair'&&e.button===0){view.setPointerCapture(e.pointerId);point(e)}};
+view.onpointermove=e=>{if(mode!=='pair'&&view.hasPointerCapture(e.pointerId))point(e)};
+document.addEventListener('keydown',e=>{
+ if(e.target===slider||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='ArrowLeft')show(id-1);
+ if(e.key==='ArrowRight')show(id+1)
+});
+function placeControls(){
+ const buttons=$('switch'), compact=window.matchMedia('(max-width:820px)').matches;
+ const before=compact?$('plate'):$('meta');
+ if(buttons.parentElement!==before.parentElement)before.parentElement.insertBefore(buttons,before);
+ size()
+}
+if(typeof window!=='undefined' && window.matchMedia){placeControls();window.addEventListener('resize',placeControls)}
+if(typeof window!=='undefined')window.addEventListener('hashchange',()=>{const n=items.findIndex(q=>String(q.id)===location.hash.slice(1));if(n>=0&&n!==id)show(n)});
+show(Math.max(0,items.findIndex(q=>String(q.id)===location.hash.substring(1))));
+pick('wipe');
+</script></body></html>

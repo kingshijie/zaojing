@@ -1,0 +1,59 @@
+{
+  "purpose": "展陈天花和外阳马在首轮图版后调整了平面尺度。保留首次出图的独立星图、力士和拆解视图。逐一核对这三场景是否受到影响。",
+  "first_blend_sha256": "0fd2d7231e4d7badaa56c210a2d26118611263b5925316626e9d13ffaa9bb53f",
+  "release_blend_sha256": "3a8158e594f461f69b03bc570847c83c9c24cda5e3867c86a1008034b0af2fd3",
+  "initial_render_numbers": [
+    27,
+    28,
+    29
+  ],
+  "other_plates": "看样包中的其余主图均由修订版工程出图。图号沿用 30 个场景各自的编号。",
+  "scene_metadata_matching": true,
+  "comparison": "按场景核对对象名称、网格、隐藏标志、集合实例和实例偏移、变换矩阵、灯具、世界底色、相机及场景登记表。核对相关网格顶点坐标、面环、面材质、材质名与颜料属性。数组编号若不同，则按坐标复核有向面和边。",
+  "limitations": "矩阵按小数点后七位比较。两版使用相同的材质生成脚本。没有逐项比较着色节点或逐像素比较渲染。",
+  "render_scenes": {
+    "27": {
+      "title": "27  图版 · 八边星图",
+      "objects_including_referenced_instances": 22,
+      "mesh_datablocks": 22,
+      "identical_raw_data": 22,
+      "reindexed": [],
+      "lights": 3,
+      "groups": 0,
+      "member_signature": "225b324c1af15c0a971ac8430c705389bcff381ff4ffae036e5dfc409981d2aa",
+      "mesh_arrays_before": "e701d79c2fb97722c688fd2db1316c9f47b5ac74716e69fda28ee486d73fd8b4",
+      "mesh_arrays_after": "e701d79c2fb97722c688fd2db1316c9f47b5ac74716e69fda28ee486d73fd8b4"
+    },
+    "28": {
+      "title": "28  图版 · 四尊力士",
+      "objects_including_referenced_instances": 39,
+      "mesh_datablocks": 39,
+      "identical_raw_data": 35,
+      "reindexed": [
+        "面部 · 圆睛与耳珰",
+        "面部 · 圆睛与耳珰.001",
+        "面部 · 圆睛与耳珰.002",
+        "面部 · 圆睛与耳珰.003"
+      ],
+      "lights": 4,
+      "groups": 4,
+      "member_signature": "8fda21a6abd06c80df55288b81cc3320ac33fbf26699d68abf2bc726913ee704",
+      "mesh_arrays_before": "c53383ff308f1516ffac13d0b9988d0d84f996024a273fd989c0f6ecbdd14549",
+      "mesh_arrays_after": "1b2f1d43f51892518b89af45049a63947a125f20798942e4a50bec2e22411c2e"
+    },
+    "29": {
+      "title": "29  图版 · 六层分解",
+      "objects_including_referenced_instances": 1704,
+      "mesh_datablocks": 392,
+      "identical_raw_data": 392,
+      "reindexed": [],
+      "lights": 20,
+      "groups": 6,
+      "member_signature": "ae70ba6e39fc4af75a3371e5b43a294d14bc24ba34a9073e351e63dd5aa2897d",
+      "mesh_arrays_before": "ff607b23d7b6d391956101a14d30576ee626189d6c73954ef2f7c7218b06276c",
+      "mesh_arrays_after": "ff607b23d7b6d391956101a14d30576ee626189d6c73954ef2f7c7218b06276c"
+    }
+  },
+  "canonical_comparisons": 4,
+  "unchanged": true
+}
